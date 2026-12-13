@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.pick6scouting.com/sitemap.xml
