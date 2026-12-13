@@ -6,6 +6,7 @@ Nov. 16, 2024 - Clemens Stadium - Collegeville, MN
 
 Saint John’s 41, Bethel 33 | Box Score | Saint John’s Recap | Bethel Recap |
 
+![Saint John's quarterback Aaron Syverson](/assets/posts/aaron-syverson.jpg)
 _Saint John's quarterback Aaron Syverson (Photo: Ella Carlson/Saint John's Athletics)_
 
 ## Game Notes

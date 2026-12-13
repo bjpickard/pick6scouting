@@ -2,6 +2,7 @@ title: 2024 East-West Shrine Bowl Preview
 date: 2024-02-01
 readtime: 2 min read
 ---
+![Brock Purdy at the 2022 East-West Shrine Bowl](/assets/posts/brock-purdy-shrine-bowl.jpg)
 _Brock Purdy played in the 2022 East-West Shrine Bowl. (Photo courtesy: Shrine Bowl Media Center)_
 
 The 99th edition of the East-West Shrine Bowl kicks off Thursday, February 1 at 8:00 p.m. ET on NFL Network.

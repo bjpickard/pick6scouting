@@ -75,6 +75,7 @@ function md(src) {
     if ((m = line.match(/^(#{2,3}) (.*)$/))) { close(); out.push(`<h${m[1].length}>${esc(m[2])}</h${m[1].length}>`); }
     else if ((m = line.match(/^- (.*)$/))) { if (list !== 'ul') { close(); out.push('<ul>'); list = 'ul'; } out.push(`<li>${esc(m[1])}</li>`); }
     else if ((m = line.match(/^\d+\. (.*)$/))) { if (list !== 'ol') { close(); out.push('<ol>'); list = 'ol'; } out.push(`<li>${esc(m[1])}</li>`); }
+    else if ((m = line.match(/^!\[(.*)\]\((.*)\)$/))) { close(); out.push(`<img class="pimg" src="${m[2]}" alt="${esc(m[1])}" loading="lazy">`); }
     else if ((m = line.match(/^_(.*)_$/))) { close(); out.push(`<p class="caption">${esc(m[1])}</p>`); }
     else { close(); out.push(`<p>${esc(line)}</p>`); }
   }
@@ -128,7 +129,7 @@ ${posts.map(p => `    <li><a href="/post/${p.slug}/"><span class="t">${esc(p.tit
 const books = [
   ['The Pick Is In', 'the-pick-is-in.jpg', 'https://a.co/d/dT8PmKu'],
   ['Off the Net', 'off-the-net.jpg', 'https://www.amazon.com/Off-Net-Favorite-Features-Football/dp/B0BCD5813G'],
-  ['The Holy Grail: Small College Football’s Greatest Rivalry', 'the-holy-grail.png', '/assets/pdfs/the-holy-grail.pdf'],
+  ['The Holy Grail: Small College Football’s Greatest Rivalry', 'the-holy-grail.jpg', '/assets/pdfs/the-holy-grail.pdf'],
   ['Allen: The Cowboy Rides Away', 'allen-the-cowboy-rides-away.jpg', '/assets/pdfs/allen-the-cowboy-rides-away.pdf'],
   ['Wrestling Rewritten: Reimagining Professional Wrestling’s Greatest Missteps and What-Ifs', 'wrestling-rewritten.jpg', 'https://www.amazon.com/Wrestling-Rewritten-Reimagining-Professional-Wrestlings/dp/B09FS5FVFV'],
 ];

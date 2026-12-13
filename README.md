@@ -8,16 +8,10 @@ Static rebuild of https://www.pick6scouting.com (formerly Wix). Plain HTML/CSS/J
 - Home page text, book list, gallery captions and nav links are at the top of `build.mjs`.
 - Post URLs match the old Wix URLs (`/post/<slug>`), and the Notebook stays at `/blog`.
 
-## Images and files to add (not downloadable from the old host in the build session)
-| File | What it is |
-|---|---|
-| `assets/img/logo.png` | P6 horizontal logo (the header falls back to text without it) |
-| `assets/img/hero-bg.jpg` | Optional chalkboard background for the book hero |
-| `assets/img/bj-pickard.jpg` | Optional author headshot for About |
-| `assets/books/the-pick-is-in.jpg` | Book cover (hero and Books) |
-| `assets/books/off-the-net.jpg`, `the-holy-grail.png`, `allen-the-cowboy-rides-away.jpg`, `wrestling-rewritten.jpg` | Book covers |
-| `assets/pdfs/the-holy-grail.pdf`, `assets/pdfs/allen-the-cowboy-rides-away.pdf` | The two PDFs that were hosted on Wix |
-| `assets/gallery/01.jpg` ... `20.jpg` | Gallery photos in the same order as `gallery` in `build.mjs` |
+## Assets
+Images came from the Wix Media Manager (resized for the web): `assets/books`, `assets/gallery` (01-20, same order as `gallery` in `build.mjs`), `assets/img` (logo, headshot, hero background), `assets/posts`.
+
+Still needed: `assets/pdfs/the-holy-grail.pdf` (32 MB original) and `assets/pdfs/allen-the-cowboy-rides-away.pdf` (7 MB). Without them the two book tiles link to missing files.
 
 ## Publish
 1. Repo Settings > Pages > Deploy from branch `main`, folder `/ (root)`.

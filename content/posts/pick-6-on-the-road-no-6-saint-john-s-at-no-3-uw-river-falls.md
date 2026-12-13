@@ -6,6 +6,8 @@ Dec. 6, 2025 - Ramer Field - River Falls, WI
 
 UW-River Falls 42, Saint John's 14 | Box Score | UW-River Falls Recap | Saint John's Recap |
 
+![Saint John's WR Dylan Wheeler](/assets/posts/dylan-wheeler.jpg)
+
 ## Game Notes
 
 - UW-River Falls advanced to the NCAA Quarterfinals for the second time in program history - and the first time since 1995 - and defeated Saint John's for the first time since 1937 in a 42-14 playoff rout.
