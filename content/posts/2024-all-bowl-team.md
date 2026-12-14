@@ -14,7 +14,7 @@ Edwards set both the Kansas State bowl game and Rate Bowl record with 196 rushin
 
 ### RB Cam Skattebo | Sr. | Arizona State | Chick-fil-A Peach Bowl
 
-Texas ended up getting the win, but Skattebo stole plenty of headlines with an incredible performance in the Peach Bowl. The Arizona State back had 242 all-purpose yards - 143 on the ground - two rushing scores and even threw a touchdown pass in the Sun Devil’s overtime loss in the CFP.
+Texas ended up getting the win, but Skattebo stole plenty of headlines with an incredible performance in the Peach Bowl. The Arizona State back had 242 all-purpose yards - 143 on the ground - two rushing scores and even threw a touchdown pass in the Sun Devils’ overtime loss in the CFP.
 
 ### WR Giles Jackson | Sr. | Washington | Sun Bowl
 

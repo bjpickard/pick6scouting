@@ -26,4 +26,4 @@ Iowa 13, Nebraska 10 | [Box Score](https://hawkeyesports.com/boxscore/fb-vs-nebr
 
 - Raiola completed 22-of-32 passes for 190 yards to close out his first collegiate regular season.
 - Ball security was an issue; Raiola fumbled three times, with the last strip-sack with 16 seconds remaining in Cornhusker territory setting up the game-winning field goal.
-- Raiola also guided Nebraska to control the ball for more than 39 minutes and convert on 8 of 17 third days … it just didn’t result in enough points to get the W.
+- Raiola also guided Nebraska to control the ball for more than 39 minutes and convert on 8 of 17 third downs … it just didn’t result in enough points to get the W.

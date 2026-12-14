@@ -6,7 +6,7 @@ The Most Wonderful Time of the Year is upon us and with an expanded playoff and 
 
 ### Boise State RB Ashton Jeanty (Fiesta Bowl)
 
-With 2,497 rushing yards and 29 touchdowns, Jeanty would have ran away with the Heisman Trophy in most other years. The spotlight of the College Football Playoff will give most of the country the chance to see him in action before bedtime - a rarity for the Boise State standout.
+With 2,497 rushing yards and 29 touchdowns, Jeanty would have run away with the Heisman Trophy in most other years. The spotlight of the College Football Playoff will give most of the country the chance to see him in action before bedtime - a rarity for the Boise State standout.
 
 ### Colorado CB/WR Travis Hunter (Alamo Bowl)
 
@@ -78,7 +78,7 @@ Kiser has played more games for the Irish - 66 - than any player in program hist
 
 ### Penn State QB Drew Allar (CFP First Round)
 
-Allar announced earlier this week his intentions to return for his senior season in 2025. After passing for 2,894 yards and 21 touchdowns already this fall, Allar figures to be a front-runnner for the 2025 Heisman Trophy and a potential first-round NFL Draft pick come 2026.
+Allar announced earlier this week his intentions to return for his senior season in 2025. After passing for 2,894 yards and 21 touchdowns already this fall, Allar figures to be a front-runner for the 2025 Heisman Trophy and a potential first-round NFL Draft pick come 2026.
 
 ### Florida QB D.J. Lagway (Gasparilla Bowl)
 

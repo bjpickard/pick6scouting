@@ -14,7 +14,7 @@ Now the heir apparent to Shedeur Sanders, Lewis had originally committed to USC 
 
 ### Florida State RB Ousmane Kromah
 
-Krohmah may not be the top running back recruit in the country, but he may well end up as the most productive right off the bat. “There’s not a player that I watched more in my coaching career live than him,” FSU head coach Mike Norvell said after flipping the four-star recruit from Georgia. Given the amount of time allocated to his recruitment, expect Kromah to be given every opportunity to see the field early and often in 2025.
+Kromah may not be the top running back recruit in the country, but he may well end up as the most productive right off the bat. “There’s not a player that I watched more in my coaching career live than him,” FSU head coach Mike Norvell said after flipping the four-star recruit from Georgia. Given the amount of time allocated to his recruitment, expect Kromah to be given every opportunity to see the field early and often in 2025.
 
 ### Oregon WR Dakorien Moore
 

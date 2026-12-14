@@ -12,7 +12,7 @@ Players are likely to rise and fall in the rankings over the next two months fol
 
 Harrison is the best player on any field he steps onto. He grades out as a prospect at the same level as Larry Fitzgerald and Calvin Johnson before him. He likely will not be the top pick in the Draft, but he may well end up as the most outstanding selection when all is said and done.
 
-### 2. USC QB Caleb Wiliams
+### 2. USC QB Caleb Williams
 
 Williams has been the top NFL quarterback prospect for the past two seasons. He won the Heisman in 2022 and despite taking a statistical step back by his standards last year, 3,000 yards and 30 touchdowns against five interceptions is hardly a “down” year.
 

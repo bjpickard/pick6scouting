@@ -142,7 +142,7 @@ Transferring from: Nebraska<br>Eligibility remaining: 2<br>HT: 6-5 | WT: 245 | C
 
 A former Freshman All-American, Umanmielen's production didn't match his ability at Nebraska where he recorded 13 tackles and 2.5 tackles for loss in 12 games in 2024.
 
-Update: Umanielen has committed to Mississippi. (12/14)
+Update: Umanmielen has committed to Mississippi. (12/14)
 
 ### LB Clev Lubin
 
