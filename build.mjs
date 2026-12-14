@@ -65,6 +65,7 @@ ${body}
 }
 
 // ---- tiny markdown -> html (headings, lists, paragraphs, _caption_ lines) ----
+const inl = t => { let o = '', last = 0, m; const re = /\[([^\]]+)\]\((https?:[^)\s]+)\)/g; while ((m = re.exec(t))) { o += esc(t.slice(last, m.index)) + `<a href="${esc(m[2])}" target="_blank" rel="noopener">${esc(m[1])}</a>`; last = re.lastIndex; } return o + esc(t.slice(last)); };
 function md(src) {
   const out = []; let list = null;
   const close = () => { if (list) { out.push(`</${list}>`); list = null; } };
@@ -73,11 +74,11 @@ function md(src) {
     let m;
     if (!line.trim()) { close(); continue; }
     if ((m = line.match(/^(#{2,3}) (.*)$/))) { close(); out.push(`<h${m[1].length}>${esc(m[2])}</h${m[1].length}>`); }
-    else if ((m = line.match(/^- (.*)$/))) { if (list !== 'ul') { close(); out.push('<ul>'); list = 'ul'; } out.push(`<li>${esc(m[1])}</li>`); }
-    else if ((m = line.match(/^\d+\. (.*)$/))) { if (list !== 'ol') { close(); out.push('<ol>'); list = 'ol'; } out.push(`<li>${esc(m[1])}</li>`); }
+    else if ((m = line.match(/^- (.*)$/))) { if (list !== 'ul') { close(); out.push('<ul>'); list = 'ul'; } out.push(`<li>${inl(m[1])}</li>`); }
+    else if ((m = line.match(/^\d+\. (.*)$/))) { if (list !== 'ol') { close(); out.push('<ol>'); list = 'ol'; } out.push(`<li>${inl(m[1])}</li>`); }
     else if ((m = line.match(/^!\[(.*)\]\((.*)\)$/))) { close(); out.push(`<img class="pimg" src="${m[2]}" alt="${esc(m[1])}" loading="lazy">`); }
     else if ((m = line.match(/^_(.*)_$/))) { close(); out.push(`<p class="caption">${esc(m[1])}</p>`); }
-    else { close(); out.push(`<p>${esc(line)}</p>`); }
+    else { close(); out.push(`<p>${inl(line)}</p>`); }
   }
   close();
   return out.join('\n');
