@@ -156,7 +156,7 @@ ${books.map(([t, img, href]) => `    <li><a href="${href}" target="_blank" rel="
 <section class="wrap" id="galleries">
   <h2 class="brush">Galleries</h2>
   <ul class="gallery">
-${gallery.map((c, i) => { const n = String(i + 1).padStart(2, '0'); return `    <li><button type="button" data-full="/assets/gallery/${n}.jpg" data-cap="${esc(c)}"><img src="/assets/gallery/${n}.jpg" alt="${esc(c)}" loading="lazy" onerror="this.remove()"><span>${esc(c)}</span></button></li>`; }).join('\n')}
+${gallery.map((c, i) => { const n = String(i + 1).padStart(2, '0'); return `    <li><button type="button" data-full="/assets/gallery/${n}.jpg" data-cap="${esc(c)}"><img src="/assets/gallery/thumb/${n}.jpg" alt="${esc(c)}" loading="lazy" decoding="async" onerror="this.remove()"><span>${esc(c)}</span></button></li>`; }).join('\n')}
   </ul>
   <p class="hint">Click a photo to zoom.</p>
 </section>
