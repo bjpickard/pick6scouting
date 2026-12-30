@@ -18,7 +18,7 @@ const tools = [
   ['Draft History', 'Every NFL Draft pick, by year', 'https://www.pro-football-reference.com/draft/'],
   ['Combine Results', 'NFL Combine measurables and testing', 'https://nflcombineresults.com/nflcombinedata.php'],
   ['Transfer Portal', 'Live college football portal tracker', 'https://www.on3.com/transfer-portal/industry/football/'],
-  ['Flag', 'Pick-6 flag football coaching resources', 'https://sites.google.com/view/picksixcoaching/home'],
+  ['Flag', 'Pick-6 flag football coaching resources', 'https://www.riverfallsgirlsflag.com/coaching-resources/'],
   ['Library', 'BJ Pickard’s Amazon author store', 'https://www.amazon.com/stores/BJ-Pickard/author/B09G3CG1HB'],
 ];
 
