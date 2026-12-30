@@ -2999,6 +2999,296 @@
   ]
  },
  {
+  "id": "wartburg-at-gustavus",
+  "title": "Wartburg at Gustavus",
+  "date": "2021-09-11",
+  "cover": "/assets/gallery/covers/wartburg-at-gustavus.jpg",
+  "photos": [
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/001.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/001.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/002.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/002.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/003.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/003.jpg",
+    "w": 520,
+    "h": 383
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/004.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/004.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/005.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/005.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/006.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/006.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/007.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/007.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/008.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/008.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/009.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/009.jpg",
+    "w": 369,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/010.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/010.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/011.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/011.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/012.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/012.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/013.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/013.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/014.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/014.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/015.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/015.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/016.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/016.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/017.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/017.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/018.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/018.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/019.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/019.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/020.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/020.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/021.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/021.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/022.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/022.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/023.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/023.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/024.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/024.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/025.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/025.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/026.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/026.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/027.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/027.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/028.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/028.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/029.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/029.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/030.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/030.jpg",
+    "w": 416,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/031.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/031.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/032.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/032.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/033.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/033.jpg",
+    "w": 520,
+    "h": 366
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/034.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/034.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/035.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/035.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/036.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/036.jpg",
+    "w": 520,
+    "h": 351
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/037.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/037.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/038.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/038.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/039.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/039.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/040.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/040.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/041.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/041.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/042.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/042.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/043.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/043.jpg",
+    "w": 520,
+    "h": 370
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/044.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/044.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/045.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/045.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/046.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/046.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/wartburg-at-gustavus/047.jpg",
+    "thumb": "/assets/gallery/wartburg-at-gustavus/thumb/047.jpg",
+    "w": 520,
+    "h": 346
+   }
+  ]
+ },
+ {
   "id": "game-day",
   "title": "Game Day Photos",
   "photos": [
