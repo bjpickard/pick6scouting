@@ -238,7 +238,8 @@
     "h": 346
    }
   ],
-  "cover": "/assets/gallery/covers/uwl-at-sju.jpg"
+  "cover": "/assets/gallery/covers/uwl-at-sju.jpg",
+  "date": "2026-09-05"
  },
  {
   "id": "sju-at-uwrf",
@@ -551,7 +552,8 @@
     "h": 347
    }
   ],
-  "cover": "/assets/gallery/covers/sju-at-uwrf.jpg"
+  "cover": "/assets/gallery/covers/sju-at-uwrf.jpg",
+  "date": "2025-12-06"
  },
  {
   "id": "shrine-2025",
@@ -2532,7 +2534,8 @@
     "h": 346
    }
   ],
-  "cover": "/assets/gallery/covers/shrine-2025.jpg"
+  "cover": "/assets/gallery/covers/shrine-2025.jpg",
+  "sortDate": "2025-01-28"
  },
  {
   "id": "sju-at-bethel",
@@ -2710,6 +2713,285 @@
    {
     "full": "/assets/gallery/sju-at-bethel/029.jpg",
     "thumb": "/assets/gallery/sju-at-bethel/thumb/029.jpg",
+    "w": 520,
+    "h": 346
+   }
+  ],
+  "date": "2021-11-13"
+ },
+ {
+  "id": "hamline-at-macalester",
+  "title": "Hamline at Macalester",
+  "date": "2021-10-30",
+  "cover": "/assets/gallery/covers/hamline-at-macalester.jpg",
+  "photos": [
+   {
+    "full": "/assets/gallery/hamline-at-macalester/001.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/001.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/002.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/002.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/003.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/003.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/004.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/004.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/005.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/005.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/006.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/006.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/007.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/007.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/008.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/008.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/009.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/009.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/010.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/010.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/011.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/011.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/012.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/012.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/013.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/013.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/014.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/014.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/015.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/015.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/016.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/016.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/017.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/017.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/018.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/018.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/019.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/019.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/020.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/020.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/021.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/021.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/022.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/022.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/023.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/023.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/024.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/024.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/025.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/025.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/026.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/026.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/027.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/027.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/028.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/028.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/029.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/029.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/030.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/030.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/031.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/031.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/032.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/032.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/033.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/033.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/034.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/034.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/035.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/035.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/036.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/036.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/037.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/037.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/038.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/038.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/039.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/039.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/040.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/040.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/041.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/041.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/042.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/042.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/043.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/043.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/044.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/044.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/hamline-at-macalester/045.jpg",
+    "thumb": "/assets/gallery/hamline-at-macalester/thumb/045.jpg",
     "w": 520,
     "h": 346
    }

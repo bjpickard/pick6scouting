@@ -189,7 +189,8 @@ const books = [
   ['Allen: The Cowboy Rides Away', 'allen-the-cowboy-rides-away.jpg', '/assets/pdfs/allen-the-cowboy-rides-away.pdf', 'Read the PDF'],
   ['Wrestling Rewritten: Reimagining Professional Wrestling’s Greatest Missteps and What-Ifs', 'wrestling-rewritten.jpg', 'https://www.amazon.com/Wrestling-Rewritten-Reimagining-Professional-Wrestlings/dp/B09FS5FVFV', 'Buy on Amazon'],
 ];
-const albums = JSON.parse(fs.readFileSync(path.join(root, 'content/galleries.json'), 'utf8')).filter(a => !a.hidden); // hidden albums stay in the JSON but are not published
+const albums = JSON.parse(fs.readFileSync(path.join(root, 'content/galleries.json'), 'utf8')).filter(a => !a.hidden).sort((a, b) => (b.sortDate || b.date || '').localeCompare(a.sortDate || a.date || '')); // newest game first; hidden albums stay in the JSON but are not published
+const fmtAlbumDate = iso => new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' }).replace(/^(Mar|Jun|Jul|Sep)\b/, m => m === 'Sep' ? 'Sept.' : m).replace(/^(Jan|Feb|Aug|Oct|Nov|Dec)\b/, '$1.');
 
 const bookDesc = { 0: 'Ki-Jana to Caleb and the making of the modern NFL Draft.' };
 const slides = books.map(([t, img, href, cta], i) => `<article class="slide${i === 0 ? ' on' : ''}" data-slide aria-roledescription="slide" aria-label="${i + 1} of ${books.length}">
@@ -237,7 +238,7 @@ ${books.slice(1).map(([t, img, href, cta]) => `    <li><a href="${href}" target=
 <section class="wrap block" id="galleries">
   <div class="sec-head"><h2 class="sec">Galleries</h2><span class="hint">Choose an album to see every photo</span></div>
   <div class="album-cards">
-${albums.map(al => `    <a class="album-card" href="/gallery/${al.id}/"><span class="ac-img"><img src="${al.cover || al.photos[0].thumb}" alt="" loading="lazy" decoding="async" width="1000" height="667"></span><span class="ac-t">${esc(al.title)}</span><span class="ac-n">${al.photos.length} photos &rarr;</span></a>`).join('\n')}
+${albums.map(al => `    <a class="album-card" href="/gallery/${al.id}/"><span class="ac-img"><img src="${al.cover || al.photos[0].thumb}" alt="" loading="lazy" decoding="async" width="1000" height="667"></span><span class="ac-t">${esc(al.title)}</span>${al.date ? `<span class="ac-d">${fmtAlbumDate(al.date)}</span>` : ''}<span class="ac-n">${al.photos.length} photos &rarr;</span></a>`).join('\n')}
   </div>
 </section>
 
@@ -262,6 +263,7 @@ for (const al of albums) {
   const body = `<section class="page-head album-head"><div class="wrap">
   <p class="crumb"><a href="/#galleries">&larr; All galleries</a></p>
   <h1>${esc(al.title)}</h1>
+  ${al.date ? `<p class="album-date">${fmtAlbumDate(al.date)}</p>` : ''}
   <p class="byline">${al.photos.length} photos &middot; click any photo to open the viewer</p>
 </div></section>
 <section class="wrap album-page">
