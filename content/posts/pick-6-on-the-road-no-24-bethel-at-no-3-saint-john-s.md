@@ -6,7 +6,7 @@ Nov. 16, 2024 - Clemens Stadium - Collegeville, MN
 
 Saint John’s 41, Bethel 33 | [Box Score](https://gojohnnies.com/sports/football/stats/2024/bethel-miac-championship-/boxscore/8883) | [Saint John’s Recap](https://gojohnnies.com/news/2024/11/16/football-no-3-sju-weathers-the-storm-to-down-no-24-bethel-41-33-for-miac-championship.aspx) | [Bethel Recap](https://athletics.bethel.edu/news/2024/11/16/football-no-24-royals-come-up-short-in-miac-title-game-at-no-3-saint-johns-41-33.aspx) |
 
-![Saint John's quarterback [Aaron Syverson](https://gojohnnies.com/roster.aspx?rp_id=16306)](/assets/posts/aaron-syverson.jpg)
+![Saint John's quarterback Aaron Syverson](/assets/posts/aaron-syverson.jpg)
 _Saint John's quarterback Aaron Syverson (Photo: Ella Carlson/Saint John's Athletics)_
 
 ## Game Notes
