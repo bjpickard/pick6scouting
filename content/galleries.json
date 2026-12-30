@@ -6737,6 +6737,464 @@
   ]
  },
  {
+  "id": "gustavus-at-bethel",
+  "title": "Gustavus at Bethel",
+  "date": "2018-09-22",
+  "cover": "/assets/gallery/covers/gustavus-at-bethel.jpg",
+  "photos": [
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/001.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/001.jpg",
+    "w": 482,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/002.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/002.jpg",
+    "w": 520,
+    "h": 298
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/003.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/003.jpg",
+    "w": 520,
+    "h": 315
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/004.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/004.jpg",
+    "w": 520,
+    "h": 494
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/005.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/005.jpg",
+    "w": 520,
+    "h": 401
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/006.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/006.jpg",
+    "w": 520,
+    "h": 322
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/007.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/007.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/008.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/008.jpg",
+    "w": 520,
+    "h": 372
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/009.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/009.jpg",
+    "w": 520,
+    "h": 430
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/010.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/010.jpg",
+    "w": 434,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/011.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/011.jpg",
+    "w": 520,
+    "h": 370
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/012.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/012.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/013.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/013.jpg",
+    "w": 520,
+    "h": 305
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/014.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/014.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/015.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/015.jpg",
+    "w": 520,
+    "h": 280
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/016.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/016.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/017.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/017.jpg",
+    "w": 412,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/018.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/018.jpg",
+    "w": 520,
+    "h": 393
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/019.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/019.jpg",
+    "w": 520,
+    "h": 463
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/020.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/020.jpg",
+    "w": 502,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/021.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/021.jpg",
+    "w": 520,
+    "h": 374
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/022.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/022.jpg",
+    "w": 469,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/023.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/023.jpg",
+    "w": 520,
+    "h": 418
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/024.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/024.jpg",
+    "w": 285,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/025.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/025.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/026.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/026.jpg",
+    "w": 493,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/027.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/027.jpg",
+    "w": 520,
+    "h": 502
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/028.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/028.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/029.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/029.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/030.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/030.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/031.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/031.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/032.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/032.jpg",
+    "w": 520,
+    "h": 426
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/033.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/033.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/034.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/034.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/035.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/035.jpg",
+    "w": 520,
+    "h": 334
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/036.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/036.jpg",
+    "w": 520,
+    "h": 380
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/037.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/037.jpg",
+    "w": 520,
+    "h": 387
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/038.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/038.jpg",
+    "w": 520,
+    "h": 285
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/039.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/039.jpg",
+    "w": 414,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/040.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/040.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/041.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/041.jpg",
+    "w": 520,
+    "h": 492
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/042.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/042.jpg",
+    "w": 520,
+    "h": 460
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/043.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/043.jpg",
+    "w": 520,
+    "h": 373
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/044.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/044.jpg",
+    "w": 358,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/045.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/045.jpg",
+    "w": 501,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/046.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/046.jpg",
+    "w": 520,
+    "h": 407
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/047.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/047.jpg",
+    "w": 410,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/048.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/048.jpg",
+    "w": 520,
+    "h": 464
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/049.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/049.jpg",
+    "w": 426,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/050.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/050.jpg",
+    "w": 520,
+    "h": 511
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/051.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/051.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/052.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/052.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/053.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/053.jpg",
+    "w": 520,
+    "h": 319
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/054.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/054.jpg",
+    "w": 520,
+    "h": 482
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/055.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/055.jpg",
+    "w": 520,
+    "h": 395
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/056.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/056.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/057.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/057.jpg",
+    "w": 520,
+    "h": 405
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/058.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/058.jpg",
+    "w": 520,
+    "h": 322
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/059.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/059.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/060.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/060.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/061.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/061.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/062.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/062.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/063.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/063.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/064.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/064.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/065.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/065.jpg",
+    "w": 520,
+    "h": 418
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/066.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/066.jpg",
+    "w": 520,
+    "h": 400
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/067.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/067.jpg",
+    "w": 404,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/068.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/068.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/069.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/069.jpg",
+    "w": 518,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/070.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/070.jpg",
+    "w": 482,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/071.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/071.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/072.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/072.jpg",
+    "w": 518,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/073.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/073.jpg",
+    "w": 520,
+    "h": 320
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/074.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/074.jpg",
+    "w": 516,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/gustavus-at-bethel/075.jpg",
+    "thumb": "/assets/gallery/gustavus-at-bethel/thumb/075.jpg",
+    "w": 508,
+    "h": 520
+   }
+  ]
+ },
+ {
   "id": "game-day",
   "title": "Game Day Photos",
   "photos": [
