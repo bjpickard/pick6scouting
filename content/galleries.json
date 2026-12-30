@@ -1,150 +1,557 @@
 [
  {
-  "id": "game-day",
-  "title": "Game Day Photos",
+  "id": "uwl-at-sju",
+  "title": "UW-La Crosse at Saint John's",
   "photos": [
    {
-    "full": "/assets/gallery/01.jpg",
-    "thumb": "/assets/gallery/thumb/01.jpg",
-    "caption": "Saint John's at UW-River Falls",
-    "w": 560,
-    "h": 412
+    "full": "/assets/gallery/uwl-at-sju/001.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/001.jpg",
+    "w": 520,
+    "h": 346
    },
    {
-    "full": "/assets/gallery/02.jpg",
-    "thumb": "/assets/gallery/thumb/02.jpg",
-    "caption": "2025 East-West Shrine Bowl",
-    "w": 560,
-    "h": 372
+    "full": "/assets/gallery/uwl-at-sju/002.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/002.jpg",
+    "w": 346,
+    "h": 520
    },
    {
-    "full": "/assets/gallery/03.jpg",
-    "thumb": "/assets/gallery/thumb/03.jpg",
-    "caption": "Saint John's at Bethel",
-    "w": 560,
-    "h": 372
+    "full": "/assets/gallery/uwl-at-sju/003.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/003.jpg",
+    "w": 520,
+    "h": 346
    },
    {
-    "full": "/assets/gallery/04.jpg",
-    "thumb": "/assets/gallery/thumb/04.jpg",
-    "caption": "Hamline at Macalester",
-    "w": 560,
-    "h": 372
+    "full": "/assets/gallery/uwl-at-sju/004.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/004.jpg",
+    "w": 520,
+    "h": 346
    },
    {
-    "full": "/assets/gallery/05.jpg",
-    "thumb": "/assets/gallery/thumb/05.jpg",
-    "caption": "Wartburg at Gustavus",
-    "w": 560,
-    "h": 372
+    "full": "/assets/gallery/uwl-at-sju/005.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/005.jpg",
+    "w": 520,
+    "h": 346
    },
    {
-    "full": "/assets/gallery/06.jpg",
-    "thumb": "/assets/gallery/thumb/06.jpg",
-    "caption": "Bethel at Saint John's",
-    "w": 560,
-    "h": 372
+    "full": "/assets/gallery/uwl-at-sju/006.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/006.jpg",
+    "w": 520,
+    "h": 346
    },
    {
-    "full": "/assets/gallery/07.jpg",
-    "thumb": "/assets/gallery/thumb/07.jpg",
-    "caption": "Saint John's vs. St. Thomas",
-    "w": 560,
-    "h": 410
+    "full": "/assets/gallery/uwl-at-sju/007.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/007.jpg",
+    "w": 520,
+    "h": 346
    },
    {
-    "full": "/assets/gallery/08.jpg",
-    "thumb": "/assets/gallery/thumb/08.jpg",
-    "caption": "Carleton at Hamline",
-    "w": 560,
-    "h": 372
+    "full": "/assets/gallery/uwl-at-sju/008.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/008.jpg",
+    "w": 520,
+    "h": 346
    },
    {
-    "full": "/assets/gallery/09.jpg",
-    "thumb": "/assets/gallery/thumb/09.jpg",
-    "caption": "Bethel at UW-River Falls",
-    "w": 560,
-    "h": 400
+    "full": "/assets/gallery/uwl-at-sju/009.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/009.jpg",
+    "w": 520,
+    "h": 346
    },
    {
-    "full": "/assets/gallery/10.jpg",
-    "thumb": "/assets/gallery/thumb/10.jpg",
-    "caption": "Saint John's at UW-Stout",
-    "w": 560,
-    "h": 372
+    "full": "/assets/gallery/uwl-at-sju/010.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/010.jpg",
+    "w": 520,
+    "h": 346
    },
    {
-    "full": "/assets/gallery/11.jpg",
-    "thumb": "/assets/gallery/thumb/11.jpg",
-    "caption": "Wartburg at Bethel",
-    "w": 560,
-    "h": 378
+    "full": "/assets/gallery/uwl-at-sju/011.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/011.jpg",
+    "w": 520,
+    "h": 346
    },
    {
-    "full": "/assets/gallery/12.jpg",
-    "thumb": "/assets/gallery/thumb/12.jpg",
-    "caption": "St. Thomas at Bethel",
-    "w": 560,
-    "h": 372
+    "full": "/assets/gallery/uwl-at-sju/012.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/012.jpg",
+    "w": 346,
+    "h": 520
    },
    {
-    "full": "/assets/gallery/13.jpg",
-    "thumb": "/assets/gallery/thumb/13.jpg",
-    "caption": "St. Thomas at Saint John's",
-    "w": 560,
-    "h": 372
+    "full": "/assets/gallery/uwl-at-sju/013.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/013.jpg",
+    "w": 520,
+    "h": 346
    },
    {
-    "full": "/assets/gallery/14.jpg",
-    "thumb": "/assets/gallery/thumb/14.jpg",
-    "caption": "Gustavus at Bethel",
-    "w": 560,
-    "h": 372
+    "full": "/assets/gallery/uwl-at-sju/014.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/014.jpg",
+    "w": 346,
+    "h": 520
    },
    {
-    "full": "/assets/gallery/15.jpg",
-    "thumb": "/assets/gallery/thumb/15.jpg",
-    "caption": "Hamline at St. Thomas",
-    "w": 560,
-    "h": 372
+    "full": "/assets/gallery/uwl-at-sju/015.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/015.jpg",
+    "w": 520,
+    "h": 346
    },
    {
-    "full": "/assets/gallery/16.jpg",
-    "thumb": "/assets/gallery/thumb/16.jpg",
-    "caption": "Concordia at Augsburg",
-    "w": 560,
-    "h": 372
+    "full": "/assets/gallery/uwl-at-sju/016.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/016.jpg",
+    "w": 520,
+    "h": 346
    },
    {
-    "full": "/assets/gallery/17.jpg",
-    "thumb": "/assets/gallery/thumb/17.jpg",
-    "caption": "Berry at St. Thomas",
-    "w": 560,
-    "h": 445
+    "full": "/assets/gallery/uwl-at-sju/017.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/017.jpg",
+    "w": 520,
+    "h": 346
    },
    {
-    "full": "/assets/gallery/18.jpg",
-    "thumb": "/assets/gallery/thumb/18.jpg",
-    "caption": "Eureka at St. Thomas",
-    "w": 560,
-    "h": 428
+    "full": "/assets/gallery/uwl-at-sju/018.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/018.jpg",
+    "w": 520,
+    "h": 346
    },
    {
-    "full": "/assets/gallery/19.jpg",
-    "thumb": "/assets/gallery/thumb/19.jpg",
-    "caption": "Saint John's vs. St. Thomas",
-    "w": 560,
-    "h": 375
+    "full": "/assets/gallery/uwl-at-sju/019.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/019.jpg",
+    "w": 520,
+    "h": 346
    },
    {
-    "full": "/assets/gallery/20.jpg",
-    "thumb": "/assets/gallery/thumb/20.jpg",
-    "caption": "UW-Eau Claire at St. Thomas",
-    "w": 560,
-    "h": 375
+    "full": "/assets/gallery/uwl-at-sju/020.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/020.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/uwl-at-sju/021.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/021.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/uwl-at-sju/022.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/022.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/uwl-at-sju/023.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/023.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/uwl-at-sju/024.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/024.jpg",
+    "w": 346,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/uwl-at-sju/025.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/025.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/uwl-at-sju/026.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/026.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/uwl-at-sju/027.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/027.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/uwl-at-sju/028.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/028.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/uwl-at-sju/029.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/029.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/uwl-at-sju/030.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/030.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/uwl-at-sju/031.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/031.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/uwl-at-sju/032.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/032.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/uwl-at-sju/033.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/033.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/uwl-at-sju/034.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/034.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/uwl-at-sju/035.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/035.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/uwl-at-sju/036.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/036.jpg",
+    "w": 346,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/uwl-at-sju/037.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/037.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/uwl-at-sju/038.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/038.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/uwl-at-sju/039.jpg",
+    "thumb": "/assets/gallery/uwl-at-sju/thumb/039.jpg",
+    "w": 520,
+    "h": 346
    }
   ],
-  "hidden": true
+  "cover": "/assets/gallery/covers/uwl-at-sju.jpg"
+ },
+ {
+  "id": "sju-at-uwrf",
+  "title": "Saint John's at UW-River Falls",
+  "photos": [
+   {
+    "full": "/assets/gallery/sju-at-uwrf/001.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/001.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/002.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/002.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/003.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/003.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/004.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/004.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/005.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/005.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/006.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/006.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/007.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/007.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/008.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/008.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/009.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/009.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/010.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/010.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/011.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/011.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/012.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/012.jpg",
+    "w": 520,
+    "h": 382
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/013.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/013.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/014.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/014.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/015.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/015.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/016.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/016.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/017.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/017.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/018.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/018.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/019.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/019.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/020.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/020.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/021.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/021.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/022.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/022.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/023.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/023.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/024.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/024.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/025.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/025.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/026.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/026.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/027.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/027.jpg",
+    "w": 520,
+    "h": 347
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/028.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/028.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/029.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/029.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/030.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/030.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/031.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/031.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/032.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/032.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/033.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/033.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/034.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/034.jpg",
+    "w": 520,
+    "h": 347
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/035.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/035.jpg",
+    "w": 520,
+    "h": 323
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/036.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/036.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/037.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/037.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/038.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/038.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/039.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/039.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/040.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/040.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/041.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/041.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/042.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/042.jpg",
+    "w": 520,
+    "h": 347
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/043.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/043.jpg",
+    "w": 520,
+    "h": 347
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/044.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/044.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/045.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/045.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/046.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/046.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/047.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/047.jpg",
+    "w": 520,
+    "h": 382
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/048.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/048.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/049.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/049.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/050.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/050.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/sju-at-uwrf/051.jpg",
+    "thumb": "/assets/gallery/sju-at-uwrf/thumb/051.jpg",
+    "w": 520,
+    "h": 347
+   }
+  ],
+  "cover": "/assets/gallery/covers/sju-at-uwrf.jpg"
  },
  {
   "id": "shrine-2025",
@@ -2124,558 +2531,154 @@
     "w": 520,
     "h": 346
    }
-  ]
+  ],
+  "cover": "/assets/gallery/covers/shrine-2025.jpg"
  },
  {
-  "id": "uwl-at-sju",
-  "title": "UW-La Crosse at Saint John's",
+  "id": "game-day",
+  "title": "Game Day Photos",
   "photos": [
    {
-    "full": "/assets/gallery/uwl-at-sju/001.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/001.jpg",
-    "w": 520,
-    "h": 346
+    "full": "/assets/gallery/01.jpg",
+    "thumb": "/assets/gallery/thumb/01.jpg",
+    "caption": "Saint John's at UW-River Falls",
+    "w": 560,
+    "h": 412
    },
    {
-    "full": "/assets/gallery/uwl-at-sju/002.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/002.jpg",
-    "w": 346,
-    "h": 520
+    "full": "/assets/gallery/02.jpg",
+    "thumb": "/assets/gallery/thumb/02.jpg",
+    "caption": "2025 East-West Shrine Bowl",
+    "w": 560,
+    "h": 372
    },
    {
-    "full": "/assets/gallery/uwl-at-sju/003.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/003.jpg",
-    "w": 520,
-    "h": 346
+    "full": "/assets/gallery/03.jpg",
+    "thumb": "/assets/gallery/thumb/03.jpg",
+    "caption": "Saint John's at Bethel",
+    "w": 560,
+    "h": 372
    },
    {
-    "full": "/assets/gallery/uwl-at-sju/004.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/004.jpg",
-    "w": 520,
-    "h": 346
+    "full": "/assets/gallery/04.jpg",
+    "thumb": "/assets/gallery/thumb/04.jpg",
+    "caption": "Hamline at Macalester",
+    "w": 560,
+    "h": 372
    },
    {
-    "full": "/assets/gallery/uwl-at-sju/005.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/005.jpg",
-    "w": 520,
-    "h": 346
+    "full": "/assets/gallery/05.jpg",
+    "thumb": "/assets/gallery/thumb/05.jpg",
+    "caption": "Wartburg at Gustavus",
+    "w": 560,
+    "h": 372
    },
    {
-    "full": "/assets/gallery/uwl-at-sju/006.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/006.jpg",
-    "w": 520,
-    "h": 346
+    "full": "/assets/gallery/06.jpg",
+    "thumb": "/assets/gallery/thumb/06.jpg",
+    "caption": "Bethel at Saint John's",
+    "w": 560,
+    "h": 372
    },
    {
-    "full": "/assets/gallery/uwl-at-sju/007.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/007.jpg",
-    "w": 520,
-    "h": 346
+    "full": "/assets/gallery/07.jpg",
+    "thumb": "/assets/gallery/thumb/07.jpg",
+    "caption": "Saint John's vs. St. Thomas",
+    "w": 560,
+    "h": 410
    },
    {
-    "full": "/assets/gallery/uwl-at-sju/008.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/008.jpg",
-    "w": 520,
-    "h": 346
+    "full": "/assets/gallery/08.jpg",
+    "thumb": "/assets/gallery/thumb/08.jpg",
+    "caption": "Carleton at Hamline",
+    "w": 560,
+    "h": 372
    },
    {
-    "full": "/assets/gallery/uwl-at-sju/009.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/009.jpg",
-    "w": 520,
-    "h": 346
+    "full": "/assets/gallery/09.jpg",
+    "thumb": "/assets/gallery/thumb/09.jpg",
+    "caption": "Bethel at UW-River Falls",
+    "w": 560,
+    "h": 400
    },
    {
-    "full": "/assets/gallery/uwl-at-sju/010.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/010.jpg",
-    "w": 520,
-    "h": 346
+    "full": "/assets/gallery/10.jpg",
+    "thumb": "/assets/gallery/thumb/10.jpg",
+    "caption": "Saint John's at UW-Stout",
+    "w": 560,
+    "h": 372
    },
    {
-    "full": "/assets/gallery/uwl-at-sju/011.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/011.jpg",
-    "w": 520,
-    "h": 346
+    "full": "/assets/gallery/11.jpg",
+    "thumb": "/assets/gallery/thumb/11.jpg",
+    "caption": "Wartburg at Bethel",
+    "w": 560,
+    "h": 378
    },
    {
-    "full": "/assets/gallery/uwl-at-sju/012.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/012.jpg",
-    "w": 346,
-    "h": 520
+    "full": "/assets/gallery/12.jpg",
+    "thumb": "/assets/gallery/thumb/12.jpg",
+    "caption": "St. Thomas at Bethel",
+    "w": 560,
+    "h": 372
    },
    {
-    "full": "/assets/gallery/uwl-at-sju/013.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/013.jpg",
-    "w": 520,
-    "h": 346
+    "full": "/assets/gallery/13.jpg",
+    "thumb": "/assets/gallery/thumb/13.jpg",
+    "caption": "St. Thomas at Saint John's",
+    "w": 560,
+    "h": 372
    },
    {
-    "full": "/assets/gallery/uwl-at-sju/014.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/014.jpg",
-    "w": 346,
-    "h": 520
+    "full": "/assets/gallery/14.jpg",
+    "thumb": "/assets/gallery/thumb/14.jpg",
+    "caption": "Gustavus at Bethel",
+    "w": 560,
+    "h": 372
    },
    {
-    "full": "/assets/gallery/uwl-at-sju/015.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/015.jpg",
-    "w": 520,
-    "h": 346
+    "full": "/assets/gallery/15.jpg",
+    "thumb": "/assets/gallery/thumb/15.jpg",
+    "caption": "Hamline at St. Thomas",
+    "w": 560,
+    "h": 372
    },
    {
-    "full": "/assets/gallery/uwl-at-sju/016.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/016.jpg",
-    "w": 520,
-    "h": 346
+    "full": "/assets/gallery/16.jpg",
+    "thumb": "/assets/gallery/thumb/16.jpg",
+    "caption": "Concordia at Augsburg",
+    "w": 560,
+    "h": 372
    },
    {
-    "full": "/assets/gallery/uwl-at-sju/017.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/017.jpg",
-    "w": 520,
-    "h": 346
+    "full": "/assets/gallery/17.jpg",
+    "thumb": "/assets/gallery/thumb/17.jpg",
+    "caption": "Berry at St. Thomas",
+    "w": 560,
+    "h": 445
    },
    {
-    "full": "/assets/gallery/uwl-at-sju/018.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/018.jpg",
-    "w": 520,
-    "h": 346
+    "full": "/assets/gallery/18.jpg",
+    "thumb": "/assets/gallery/thumb/18.jpg",
+    "caption": "Eureka at St. Thomas",
+    "w": 560,
+    "h": 428
    },
    {
-    "full": "/assets/gallery/uwl-at-sju/019.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/019.jpg",
-    "w": 520,
-    "h": 346
+    "full": "/assets/gallery/19.jpg",
+    "thumb": "/assets/gallery/thumb/19.jpg",
+    "caption": "Saint John's vs. St. Thomas",
+    "w": 560,
+    "h": 375
    },
    {
-    "full": "/assets/gallery/uwl-at-sju/020.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/020.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/uwl-at-sju/021.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/021.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/uwl-at-sju/022.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/022.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/uwl-at-sju/023.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/023.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/uwl-at-sju/024.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/024.jpg",
-    "w": 346,
-    "h": 520
-   },
-   {
-    "full": "/assets/gallery/uwl-at-sju/025.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/025.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/uwl-at-sju/026.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/026.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/uwl-at-sju/027.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/027.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/uwl-at-sju/028.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/028.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/uwl-at-sju/029.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/029.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/uwl-at-sju/030.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/030.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/uwl-at-sju/031.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/031.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/uwl-at-sju/032.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/032.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/uwl-at-sju/033.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/033.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/uwl-at-sju/034.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/034.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/uwl-at-sju/035.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/035.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/uwl-at-sju/036.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/036.jpg",
-    "w": 346,
-    "h": 520
-   },
-   {
-    "full": "/assets/gallery/uwl-at-sju/037.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/037.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/uwl-at-sju/038.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/038.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/uwl-at-sju/039.jpg",
-    "thumb": "/assets/gallery/uwl-at-sju/thumb/039.jpg",
-    "w": 520,
-    "h": 346
+    "full": "/assets/gallery/20.jpg",
+    "thumb": "/assets/gallery/thumb/20.jpg",
+    "caption": "UW-Eau Claire at St. Thomas",
+    "w": 560,
+    "h": 375
    }
-  ]
- },
- {
-  "id": "sju-at-uwrf",
-  "title": "Saint John's at UW-River Falls",
-  "photos": [
-   {
-    "full": "/assets/gallery/sju-at-uwrf/001.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/001.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/002.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/002.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/003.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/003.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/004.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/004.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/005.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/005.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/006.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/006.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/007.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/007.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/008.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/008.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/009.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/009.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/010.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/010.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/011.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/011.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/012.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/012.jpg",
-    "w": 520,
-    "h": 382
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/013.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/013.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/014.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/014.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/015.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/015.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/016.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/016.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/017.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/017.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/018.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/018.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/019.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/019.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/020.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/020.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/021.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/021.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/022.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/022.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/023.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/023.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/024.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/024.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/025.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/025.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/026.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/026.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/027.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/027.jpg",
-    "w": 520,
-    "h": 347
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/028.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/028.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/029.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/029.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/030.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/030.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/031.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/031.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/032.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/032.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/033.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/033.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/034.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/034.jpg",
-    "w": 520,
-    "h": 347
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/035.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/035.jpg",
-    "w": 520,
-    "h": 323
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/036.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/036.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/037.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/037.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/038.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/038.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/039.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/039.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/040.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/040.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/041.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/041.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/042.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/042.jpg",
-    "w": 520,
-    "h": 347
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/043.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/043.jpg",
-    "w": 520,
-    "h": 347
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/044.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/044.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/045.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/045.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/046.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/046.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/047.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/047.jpg",
-    "w": 520,
-    "h": 382
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/048.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/048.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/049.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/049.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/050.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/050.jpg",
-    "w": 520,
-    "h": 346
-   },
-   {
-    "full": "/assets/gallery/sju-at-uwrf/051.jpg",
-    "thumb": "/assets/gallery/sju-at-uwrf/thumb/051.jpg",
-    "w": 520,
-    "h": 347
-   }
-  ]
+  ],
+  "hidden": true
  }
 ]

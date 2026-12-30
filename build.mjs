@@ -237,7 +237,7 @@ ${books.slice(1).map(([t, img, href, cta]) => `    <li><a href="${href}" target=
 <section class="wrap block" id="galleries">
   <div class="sec-head"><h2 class="sec">Galleries</h2><span class="hint">Choose an album to see every photo</span></div>
   <div class="album-cards">
-${albums.map(al => `    <a class="album-card" href="/gallery/${al.id}/"><span class="ac-img"><img src="${al.photos[0].thumb}" alt="" loading="lazy" decoding="async" width="${al.photos[0].w}" height="${al.photos[0].h}"></span><span class="ac-t">${esc(al.title)}</span><span class="ac-n">${al.photos.length} photos &rarr;</span></a>`).join('\n')}
+${albums.map(al => `    <a class="album-card" href="/gallery/${al.id}/"><span class="ac-img"><img src="${al.cover || al.photos[0].thumb}" alt="" loading="lazy" decoding="async" width="1000" height="667"></span><span class="ac-t">${esc(al.title)}</span><span class="ac-n">${al.photos.length} photos &rarr;</span></a>`).join('\n')}
   </div>
 </section>
 
@@ -269,7 +269,7 @@ for (const al of albums) {
 ${al.photos.map((ph, i) => { const cap = ph.caption || ''; const alt = cap || `${al.title}, photo ${i + 1}`; return `    <li><button type="button" data-full="${ph.full}" data-cap="${escA(cap)}"><img src="${ph.thumb}" alt="${escA(alt)}" loading="lazy" decoding="async" width="${ph.w}" height="${ph.h}">${cap ? `<span>${esc(cap)}</span>` : ''}</button></li>`; }).join('\n')}
   </ul>
 </section>`;
-  write(`gallery/${al.id}/index.html`, layout({ title: `${al.title} | Pick-6 Scouting`, desc: `${al.title}: photo gallery from Pick-6 Scouting.`, canonical: `/gallery/${al.id}/`, active: 'Gallery', body, ogImage: al.photos[0].full, bodyClass: 'is-album' }));
+  write(`gallery/${al.id}/index.html`, layout({ title: `${al.title} | Pick-6 Scouting`, desc: `${al.title}: photo gallery from Pick-6 Scouting.`, canonical: `/gallery/${al.id}/`, active: 'Gallery', body, ogImage: al.cover || al.photos[0].full, bodyClass: 'is-album' }));
 }
 
 // ---- sitemap / robots / 404 ----
