@@ -238,7 +238,7 @@ ${books.slice(1).map(([t, img, href, cta]) => `    <li><a href="${href}" target=
 <section class="wrap block" id="galleries">
   <div class="sec-head"><h2 class="sec">Galleries</h2><span class="hint">Choose an album to see every photo</span></div>
   <div class="album-cards">
-${albums.map(al => `    <a class="album-card" href="/gallery/${al.id}/"><span class="ac-img"><img src="${al.cover || al.photos[0].thumb}" alt="" loading="lazy" decoding="async" width="1000" height="667"></span><span class="ac-t">${esc(al.title)}</span>${al.date ? `<span class="ac-d">${fmtAlbumDate(al.date)}</span>` : ''}<span class="ac-n">${al.photos.length} photos &rarr;</span></a>`).join('\n')}
+${albums.map(al => `    <a class="album-card" href="/gallery/${al.id}/"><span class="ac-img"><img src="${al.cover || al.photos[0].thumb}" alt="" loading="lazy" decoding="async" width="1000" height="667"></span><span class="ac-t">${esc(al.title)}</span>${al.date ? `<span class="ac-d">${al.dateLabel || fmtAlbumDate(al.date)}</span>` : ''}<span class="ac-n">${al.photos.length} photos &rarr;</span></a>`).join('\n')}
   </div>
 </section>
 
@@ -263,7 +263,7 @@ for (const al of albums) {
   const body = `<section class="page-head album-head"><div class="wrap">
   <p class="crumb"><a href="/#galleries">&larr; All galleries</a></p>
   <h1>${esc(al.title)}</h1>
-  ${al.date ? `<p class="album-date">${fmtAlbumDate(al.date)}</p>` : ''}
+  ${al.date ? `<p class="album-date">${al.dateLabel || fmtAlbumDate(al.date)}</p>` : ''}
   <p class="byline">${al.photos.length} photos &middot; click any photo to open the viewer</p>
 </div></section>
 <section class="wrap album-page">
