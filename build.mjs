@@ -10,10 +10,9 @@ const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&
 const escA = s => esc(s).replace(/"/g, '&quot;');
 
 const primary = [
-  ['Notebook', '/blog/'],
   ['Books', '/#books'],
-  ['Gallery', '/#galleries'],
   ['About', '/#about'],
+  ['Gallery', '/#galleries'],
 ];
 const tools = [
   ['Draft History', 'Every NFL Draft pick, by year', 'https://www.pro-football-reference.com/draft/'],
@@ -23,7 +22,7 @@ const tools = [
   ['Library', 'BJ Pickard’s Amazon author store', 'https://www.amazon.com/stores/BJ-Pickard/author/B09G3CG1HB'],
 ];
 
-function layout({ title, desc, canonical, active, body, ogImage, bodyClass = '' }) {
+function layout({ title, desc, canonical, active, body, ogImage, bodyClass = '', noindex = false }) {
   const links = primary.map(([label, href]) =>
     `<a href="${href}"${label === active ? ' class="active" aria-current="page"' : ''}>${label}</a>`).join('');
   const toolLinks = tools.map(([label, , href]) => `<a href="${href}" target="_blank" rel="noopener">${label}<span aria-hidden="true"> &#8599;</span></a>`).join('');
@@ -35,7 +34,8 @@ function layout({ title, desc, canonical, active, body, ogImage, bodyClass = '' 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${escA(desc)}">
-<meta name="theme-color" content="#0c0e11">
+<meta name="theme-color" content="#faf6ec">
+${noindex ? '<meta name="robots" content="noindex, nofollow">' : ''}
 <link rel="canonical" href="${SITE}${canonical}">
 <meta property="og:site_name" content="Pick-6 Scouting">
 <meta property="og:title" content="${escA(title)}">
@@ -54,7 +54,7 @@ ${ogImage ? `<meta property="og:image" content="${SITE}${ogImage}">` : ''}
 <div class="progress" aria-hidden="true"><i></i></div>
 <header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="/" aria-label="Pick-6 Scouting home"><img src="/assets/img/logo-light.png" alt="Pick-6 Scouting" width="150" height="47"></a>
+    <a class="brand" href="/" aria-label="Pick-6 Scouting home"><img src="/assets/img/logo-gold.png" alt="Pick-6 Scouting" width="150" height="47"></a>
     <button class="menu-btn" aria-expanded="false" aria-controls="site-nav"><span>Menu</span></button>
     <nav id="site-nav" aria-label="Main">
       ${links}
@@ -70,7 +70,7 @@ ${body}
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <img src="/assets/img/logo-light.png" alt="Pick-6 Scouting" width="130" height="41" loading="lazy">
+    <img src="/assets/img/logo-gold.png" alt="Pick-6 Scouting" width="130" height="41" loading="lazy">
     <nav aria-label="Footer">${foot}</nav>
     <p>&copy; ${year} Pick-6 Scouting | Pick-6 Communications, LLC</p>
   </div>
@@ -145,7 +145,7 @@ for (const p of posts) {
   const body = `<article class="post">
   <header class="post-head">
     <div class="wrap narrow">
-      <p class="crumb"><a href="/blog/">&larr; Notebook</a> <span>/</span> <a href="/blog/#${catSlug(p.cat)}">${esc(p.cat)}</a></p>
+      <p class="crumb"><a href="/">&larr; Pick-6 Scouting</a></p>
       <h1>${esc(p.title)}</h1>
       <p class="byline">By BJ Pickard &middot; <time datetime="${p.date}">${fmtDate(p.date)}</time> &middot; ${esc(p.readtime)}</p>
     </div>
@@ -153,19 +153,14 @@ for (const p of posts) {
   <div class="wrap narrow post-body">
 ${md(p.body)}
   </div>
-  <nav class="wrap narrow pager" aria-label="More posts">
-    ${older ? `<a class="prev" href="/post/${older.slug}/"><small>&larr; Older</small>${esc(older.title)}</a>` : '<span></span>'}
-    ${newer ? `<a class="next" href="/post/${newer.slug}/"><small>Newer &rarr;</small>${esc(newer.title)}</a>` : '<span></span>'}
-  </nav>
-  ${more.length ? `<section class="wrap more"><h2 class="sec">More ${esc(p.cat)}</h2><div class="cards">${more.map(m => card(m)).join('')}</div></section>` : ''}
 </article>`;
-  write(`post/${p.slug}/index.html`, layout({ title: `${p.title} | Pick-6 Scouting`, desc: p.excerpt, canonical: `/post/${p.slug}/`, active: 'Notebook', body, ogImage: p.img || '/assets/books/the-pick-is-in.jpg', bodyClass: 'is-post' }));
+  write(`post/${p.slug}/index.html`, layout({ title: `${p.title} | Pick-6 Scouting`, desc: p.excerpt, canonical: `/post/${p.slug}/`, active: '', body, ogImage: p.img || '/assets/books/the-pick-is-in.jpg', bodyClass: 'is-post', noindex: true }));
 }
 
 const cats = [...new Map(posts.map(p => [catSlug(p.cat), p.cat])).entries()];
 write('blog/index.html', layout({
   title: 'Notebook | Pick-6 Scouting', desc: 'The Pick-6 Scouting Notebook: NFL Draft prospects, all-star games, transfers, recruiting and Pick-6 On the Road game notes by BJ Pickard.',
-  canonical: '/blog/', active: 'Notebook', ogImage: '/assets/books/the-pick-is-in.jpg',
+  canonical: '/blog/', active: '', ogImage: '/assets/books/the-pick-is-in.jpg', noindex: true,
   body: `<section class="page-head"><div class="wrap">
   <p class="kicker">The Notebook</p>
   <h1>Scouting notes, <span>straight from the film room.</span></h1>
@@ -196,52 +191,26 @@ const books = [
 ];
 const gallery = ['Saint John\'s at UW-River Falls', '2025 East-West Shrine Bowl', 'Saint John\'s at Bethel', 'Hamline at Macalester', 'Wartburg at Gustavus', 'Bethel at Saint John\'s', 'Saint John\'s vs. St. Thomas', 'Carleton at Hamline', 'Bethel at UW-River Falls', 'Saint John\'s at UW-Stout', 'Wartburg at Bethel', 'St. Thomas at Bethel', 'St. Thomas at Saint John\'s', 'Gustavus at Bethel', 'Hamline at St. Thomas', 'Concordia at Augsburg', 'Berry at St. Thomas', 'Eureka at St. Thomas', 'Saint John\'s vs. St. Thomas', 'UW-Eau Claire at St. Thomas'];
 
-const latest = posts.slice(0, 4);
-const slides = [
-  `<article class="slide on" data-slide aria-roledescription="slide" aria-label="1 of 5">
-    <div class="slide-bg book-bg"></div>
-    <div class="wrap slide-in book-slide">
-      <img class="cover" src="/assets/books/the-pick-is-in.jpg" alt="The Pick Is In by BJ Pickard" width="300" height="453">
-      <div>
-        <p class="kicker">New book</p>
-        <h2>The Pick Is In</h2>
-        <p class="lede">Ki-Jana to Caleb and the making of the modern NFL Draft.</p>
-        <p class="actions"><a class="btn" href="https://www.amazon.com/dp/B0DPR9TZFQ" target="_blank" rel="noopener">Buy Now</a> <a class="btn ghost" href="#books">Explore the books</a></p>
-      </div>
-    </div>
-  </article>`,
-  ...latest.map((p, i) => `<article class="slide" data-slide aria-roledescription="slide" aria-label="${i + 2} of 5">
-    <div class="slide-bg"${p.img ? ` style="background-image:url(${p.img})"` : ''}></div>
+const bookDesc = { 0: 'Ki-Jana to Caleb and the making of the modern NFL Draft.' };
+const slides = books.map(([t, img, href, cta], i) => `<article class="slide${i === 0 ? ' on' : ''}" data-slide aria-roledescription="slide" aria-label="${i + 1} of ${books.length}">
     <div class="wrap slide-in">
-      <div class="story">
-        <p class="kicker">${esc(p.cat)}</p>
-        <h2>${esc(p.title)}</h2>
-        <p class="lede">${esc(p.excerpt)}</p>
-        <p class="actions"><a class="btn" href="/post/${p.slug}/">Read the story</a> <span class="when">${fmtDate(p.date)} &middot; ${esc(p.readtime)}</span></p>
+      <img class="cover" src="/assets/books/${img}" alt="${escA(t)} by BJ Pickard" width="300" height="${i === 0 ? 453 : 400}"${i === 0 ? '' : ' loading="lazy"'}>
+      <div class="slide-copy">
+        <p class="kicker">${i === 0 ? 'New book' : 'By BJ Pickard'}</p>
+        <h2>${esc(t.split(':')[0])}</h2>
+        ${i === 0 ? `<p class="lede">${bookDesc[0]}</p>` : t.includes(':') ? `<p class="lede">${esc(t.split(':').slice(1).join(':').trim())}</p>` : ''}
+        <p class="actions"><a class="btn" href="${href}" target="_blank" rel="noopener">${cta === 'Buy on Amazon' ? 'Buy Now' : cta}</a></p>
       </div>
     </div>
-  </article>`)
-].join('\n  ');
+  </article>`).join('\n  ');
 
-const home = `<section class="hero" data-carousel aria-roledescription="carousel" aria-label="Featured">
+const home = `<section class="hero" data-carousel aria-roledescription="carousel" aria-label="Books by BJ Pickard">
   <div class="slides">
   ${slides}
   </div>
   <div class="hero-ctl wrap">
-    <div class="dots" role="tablist" aria-label="Choose slide">${slides.split('data-slide').slice(1).map((_, i) => `<button type="button" role="tab" aria-label="Slide ${i + 1}"${i === 0 ? ' class="on"' : ''}></button>`).join('')}</div>
-    <div class="arrows"><button type="button" class="prev" aria-label="Previous slide">&#8592;</button><button type="button" class="pause" aria-label="Pause slideshow">&#10074;&#10074;</button><button type="button" class="next" aria-label="Next slide">&#8594;</button></div>
-  </div>
-</section>
-
-<section class="toolbar" aria-label="Scouting tools"><div class="wrap">
-  <p>Scouting Tools</p>
-  <div class="tool-row">${tools.slice(0, 4).map(([l, d, h]) => `<a href="${h}" target="_blank" rel="noopener"><strong>${l} <span aria-hidden="true">&#8599;</span></strong><small>${d}</small></a>`).join('')}</div>
-</div></section>
-
-<section class="wrap block" id="latest">
-  <div class="sec-head"><h2 class="sec">Latest from the Notebook</h2><a class="more-link" href="/blog/">All ${posts.length} posts &rarr;</a></div>
-  <div class="cards feature">
-${posts.slice(0, 7).map((p, i) => card(p, i === 0 ? 'lead' : '')).join('\n')}
+    <div class="dots" role="tablist" aria-label="Choose book">${books.map((_, i) => `<button type="button" role="tab" aria-label="Book ${i + 1}"${i === 0 ? ' class="on"' : ''}></button>`).join('')}</div>
+    <div class="arrows"><button type="button" class="prev" aria-label="Previous book">&#8592;</button><button type="button" class="pause" aria-label="Pause slideshow">&#10074;&#10074;</button><button type="button" class="next" aria-label="Next book">&#8594;</button></div>
   </div>
 </section>
 
@@ -260,14 +229,8 @@ ${posts.slice(0, 7).map((p, i) => card(p, i === 0 ? 'lead' : '')).join('\n')}
   <ul class="shelf">
 ${books.slice(1).map(([t, img, href, cta]) => `    <li><a href="${href}" target="_blank" rel="noopener"><img src="/assets/books/${img}" alt="${escA(t)}" width="240" height="320" loading="lazy"><span class="bt">${esc(t)}</span><span class="cta">${cta} &rarr;</span></a></li>`).join('\n')}
   </ul>
+  <p class="author-link"><a class="btn ghost" href="https://www.amazon.com/stores/BJ-Pickard/author/B09G3CG1HB" target="_blank" rel="noopener">See all books on Amazon</a></p>
 </div></section>
-
-<section class="wrap block" id="galleries">
-  <div class="sec-head"><h2 class="sec">Gallery</h2><span class="hint">Tap a photo to open the viewer</span></div>
-  <ul class="gallery">
-${gallery.map((c, i) => { const n = String(i + 1).padStart(2, '0'); return `    <li><button type="button" data-full="/assets/gallery/${n}.jpg" data-cap="${escA(c)}"><img src="/assets/gallery/thumb/${n}.jpg" alt="${escA(c)}" loading="lazy" decoding="async"><span>${esc(c)}</span></button></li>`; }).join('\n')}
-  </ul>
-</section>
 
 <section class="about-sec" id="about"><div class="wrap block">
   <div class="about">
@@ -279,15 +242,22 @@ ${gallery.map((c, i) => { const n = String(i + 1).padStart(2, '0'); return `    
       <p class="social"><a class="btn ghost" href="https://www.amazon.com/stores/BJ-Pickard/author/B09G3CG1HB" target="_blank" rel="noopener">Amazon Author Page</a> <a class="btn ghost" href="https://www.linkedin.com/in/bjpickard/" target="_blank" rel="noopener">LinkedIn</a></p>
     </div>
   </div>
-</div></section>`;
+</div></section>
+
+<section class="wrap block" id="galleries">
+  <div class="sec-head"><h2 class="sec">Gallery</h2><span class="hint">Tap a photo to open the viewer</span></div>
+  <ul class="gallery">
+${gallery.map((c, i) => { const n = String(i + 1).padStart(2, '0'); return `    <li><button type="button" data-full="/assets/gallery/${n}.jpg" data-cap="${escA(c)}"><img src="/assets/gallery/thumb/${n}.jpg" alt="${escA(c)}" loading="lazy" decoding="async"><span>${esc(c)}</span></button></li>`; }).join('\n')}
+  </ul>
+</section>`;
 write('index.html', layout({
   title: 'Home | Pick-6 Scouting', desc: 'Pick-6 Scouting: NFL Draft analysis, scouting notes and books by BJ Pickard, including The Pick Is In.',
   canonical: '/', active: 'Home', body: home, ogImage: '/assets/books/the-pick-is-in.jpg', bodyClass: 'is-home'
 }));
 
 // ---- sitemap / robots / 404 ----
-const urls = ['/', '/blog/', ...posts.map(p => `/post/${p.slug}/`)];
+const urls = ['/'];
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${SITE}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
-write('404.html', layout({ title: 'Page not found | Pick-6 Scouting', desc: 'Page not found.', canonical: '/404.html', active: '', body: '<section class="wrap narrow notfound"><h1>Incomplete pass</h1><p>That page is out of bounds. Head back to the <a href="/">home page</a> or the <a href="/blog/">Notebook</a>.</p></section>' }));
+write('404.html', layout({ title: 'Page not found | Pick-6 Scouting', desc: 'Page not found.', canonical: '/404.html', active: '', body: '<section class="wrap narrow notfound"><h1>Incomplete pass</h1><p>That page is out of bounds. Head back to the <a href="/">home page</a> .</p></section>' }));
 console.log(`Built ${posts.length} posts.`);
