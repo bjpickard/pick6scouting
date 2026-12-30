@@ -1,0 +1,108 @@
+[
+  {
+    "id": "game-day",
+    "title": "Game Day Photos",
+    "photos": [
+      {
+        "full": "/assets/gallery/01.jpg",
+        "thumb": "/assets/gallery/thumb/01.jpg",
+        "caption": "Saint John's at UW-River Falls"
+      },
+      {
+        "full": "/assets/gallery/02.jpg",
+        "thumb": "/assets/gallery/thumb/02.jpg",
+        "caption": "2025 East-West Shrine Bowl"
+      },
+      {
+        "full": "/assets/gallery/03.jpg",
+        "thumb": "/assets/gallery/thumb/03.jpg",
+        "caption": "Saint John's at Bethel"
+      },
+      {
+        "full": "/assets/gallery/04.jpg",
+        "thumb": "/assets/gallery/thumb/04.jpg",
+        "caption": "Hamline at Macalester"
+      },
+      {
+        "full": "/assets/gallery/05.jpg",
+        "thumb": "/assets/gallery/thumb/05.jpg",
+        "caption": "Wartburg at Gustavus"
+      },
+      {
+        "full": "/assets/gallery/06.jpg",
+        "thumb": "/assets/gallery/thumb/06.jpg",
+        "caption": "Bethel at Saint John's"
+      },
+      {
+        "full": "/assets/gallery/07.jpg",
+        "thumb": "/assets/gallery/thumb/07.jpg",
+        "caption": "Saint John's vs. St. Thomas"
+      },
+      {
+        "full": "/assets/gallery/08.jpg",
+        "thumb": "/assets/gallery/thumb/08.jpg",
+        "caption": "Carleton at Hamline"
+      },
+      {
+        "full": "/assets/gallery/09.jpg",
+        "thumb": "/assets/gallery/thumb/09.jpg",
+        "caption": "Bethel at UW-River Falls"
+      },
+      {
+        "full": "/assets/gallery/10.jpg",
+        "thumb": "/assets/gallery/thumb/10.jpg",
+        "caption": "Saint John's at UW-Stout"
+      },
+      {
+        "full": "/assets/gallery/11.jpg",
+        "thumb": "/assets/gallery/thumb/11.jpg",
+        "caption": "Wartburg at Bethel"
+      },
+      {
+        "full": "/assets/gallery/12.jpg",
+        "thumb": "/assets/gallery/thumb/12.jpg",
+        "caption": "St. Thomas at Bethel"
+      },
+      {
+        "full": "/assets/gallery/13.jpg",
+        "thumb": "/assets/gallery/thumb/13.jpg",
+        "caption": "St. Thomas at Saint John's"
+      },
+      {
+        "full": "/assets/gallery/14.jpg",
+        "thumb": "/assets/gallery/thumb/14.jpg",
+        "caption": "Gustavus at Bethel"
+      },
+      {
+        "full": "/assets/gallery/15.jpg",
+        "thumb": "/assets/gallery/thumb/15.jpg",
+        "caption": "Hamline at St. Thomas"
+      },
+      {
+        "full": "/assets/gallery/16.jpg",
+        "thumb": "/assets/gallery/thumb/16.jpg",
+        "caption": "Concordia at Augsburg"
+      },
+      {
+        "full": "/assets/gallery/17.jpg",
+        "thumb": "/assets/gallery/thumb/17.jpg",
+        "caption": "Berry at St. Thomas"
+      },
+      {
+        "full": "/assets/gallery/18.jpg",
+        "thumb": "/assets/gallery/thumb/18.jpg",
+        "caption": "Eureka at St. Thomas"
+      },
+      {
+        "full": "/assets/gallery/19.jpg",
+        "thumb": "/assets/gallery/thumb/19.jpg",
+        "caption": "Saint John's vs. St. Thomas"
+      },
+      {
+        "full": "/assets/gallery/20.jpg",
+        "thumb": "/assets/gallery/thumb/20.jpg",
+        "caption": "UW-Eau Claire at St. Thomas"
+      }
+    ]
+  }
+]

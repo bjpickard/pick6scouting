@@ -11,8 +11,8 @@ const escA = s => esc(s).replace(/"/g, '&quot;');
 
 const primary = [
   ['Books', '/#books'],
-  ['About', '/#about'],
   ['Gallery', '/#galleries'],
+  ['About', '/#about'],
 ];
 const tools = [
   ['Draft History', 'Every NFL Draft pick, by year', 'https://www.pro-football-reference.com/draft/'],
@@ -189,7 +189,7 @@ const books = [
   ['Allen: The Cowboy Rides Away', 'allen-the-cowboy-rides-away.jpg', '/assets/pdfs/allen-the-cowboy-rides-away.pdf', 'Read the PDF'],
   ['Wrestling Rewritten: Reimagining Professional Wrestling’s Greatest Missteps and What-Ifs', 'wrestling-rewritten.jpg', 'https://www.amazon.com/Wrestling-Rewritten-Reimagining-Professional-Wrestlings/dp/B09FS5FVFV', 'Buy on Amazon'],
 ];
-const gallery = ['Saint John\'s at UW-River Falls', '2025 East-West Shrine Bowl', 'Saint John\'s at Bethel', 'Hamline at Macalester', 'Wartburg at Gustavus', 'Bethel at Saint John\'s', 'Saint John\'s vs. St. Thomas', 'Carleton at Hamline', 'Bethel at UW-River Falls', 'Saint John\'s at UW-Stout', 'Wartburg at Bethel', 'St. Thomas at Bethel', 'St. Thomas at Saint John\'s', 'Gustavus at Bethel', 'Hamline at St. Thomas', 'Concordia at Augsburg', 'Berry at St. Thomas', 'Eureka at St. Thomas', 'Saint John\'s vs. St. Thomas', 'UW-Eau Claire at St. Thomas'];
+const albums = JSON.parse(fs.readFileSync(path.join(root, 'content/galleries.json'), 'utf8'));
 
 const bookDesc = { 0: 'Ki-Jana to Caleb and the making of the modern NFL Draft.' };
 const slides = books.map(([t, img, href, cta], i) => `<article class="slide${i === 0 ? ' on' : ''}" data-slide aria-roledescription="slide" aria-label="${i + 1} of ${books.length}">
@@ -232,6 +232,20 @@ ${books.slice(1).map(([t, img, href, cta]) => `    <li><a href="${href}" target=
   <p class="author-link"><a class="btn ghost" href="https://www.amazon.com/stores/BJ-Pickard/author/B09G3CG1HB" target="_blank" rel="noopener">See all books on Amazon</a></p>
 </div></section>
 
+
+
+<section class="wrap block" id="galleries">
+  <div class="sec-head"><h2 class="sec">Gallery</h2><span class="hint">Tap a photo to open the viewer</span></div>
+  ${albums.length > 1 ? `<div class="album-tabs" role="tablist" aria-label="Photo galleries">${albums.map((al, k) => `<button type="button" role="tab" data-album="${al.id}" aria-selected="${k === 0}"${k === 0 ? ' class="on"' : ''}>${esc(al.title)} <em>${al.photos.length}</em></button>`).join('')}</div>` : ''}
+${albums.map((al, k) => `  <div class="album" id="album-${al.id}"${k ? ' hidden' : ''}>
+    ${albums.length === 1 ? `<h3 class="album-title">${esc(al.title)} <em>${al.photos.length} photos</em></h3>` : ''}
+    <ul class="gallery">
+${al.photos.map(ph => `      <li><button type="button" data-full="${ph.full}" data-cap="${escA(ph.caption)}"><img src="${ph.thumb}" alt="${escA(ph.caption)}" loading="lazy" decoding="async"><span>${esc(ph.caption)}</span></button></li>`).join('\n')}
+    </ul>
+    ${al.photos.length > 8 ? `<p class="album-more"><button type="button" class="btn ghost show-all" aria-expanded="false">Show all ${al.photos.length} photos</button></p>` : ''}
+  </div>`).join('\n')}
+</section>
+
 <section class="about-sec" id="about"><div class="wrap block">
   <div class="about">
     <img src="/assets/img/bj-pickard.jpg" alt="BJ Pickard" width="360" height="240" loading="lazy">
@@ -242,14 +256,7 @@ ${books.slice(1).map(([t, img, href, cta]) => `    <li><a href="${href}" target=
       <p class="social"><a class="btn ghost" href="https://www.amazon.com/stores/BJ-Pickard/author/B09G3CG1HB" target="_blank" rel="noopener">Amazon Author Page</a> <a class="btn ghost" href="https://www.linkedin.com/in/bjpickard/" target="_blank" rel="noopener">LinkedIn</a></p>
     </div>
   </div>
-</div></section>
-
-<section class="wrap block" id="galleries">
-  <div class="sec-head"><h2 class="sec">Gallery</h2><span class="hint">Tap a photo to open the viewer</span></div>
-  <ul class="gallery">
-${gallery.map((c, i) => { const n = String(i + 1).padStart(2, '0'); return `    <li><button type="button" data-full="/assets/gallery/${n}.jpg" data-cap="${escA(c)}"><img src="/assets/gallery/thumb/${n}.jpg" alt="${escA(c)}" loading="lazy" decoding="async"><span>${esc(c)}</span></button></li>`; }).join('\n')}
-  </ul>
-</section>`;
+</div></section>`;
 write('index.html', layout({
   title: 'Home | Pick-6 Scouting', desc: 'Pick-6 Scouting: NFL Draft analysis, scouting notes and books by BJ Pickard, including The Pick Is In.',
   canonical: '/', active: 'Home', body: home, ogImage: '/assets/books/the-pick-is-in.jpg', bodyClass: 'is-home'

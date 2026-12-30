@@ -288,3 +288,13 @@ a{color:#185834}a:hover{color:#0f3d27}
   .slides,.slide-in{min-height:560px}
   .slide h2{font-size:clamp(38px,11vw,56px)}
 }
+
+/* albums */
+.album-tabs{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 24px}
+.album-tabs button{font:700 16px/1 var(--head);text-transform:uppercase;letter-spacing:.07em;color:var(--text);background:#fff;border:1px solid var(--line);border-radius:999px;padding:12px 18px;cursor:pointer}
+.album-tabs button em{font-style:normal;color:var(--muted);margin-left:4px}
+.album-tabs button.on{background:#185834;border-color:#185834;color:#fff}.album-tabs button.on em{color:#d8e7dc}
+.album-title{font-size:26px;font-weight:700;color:var(--green-dk);margin:0 0 18px}.album-title em{font-style:normal;font:500 15px var(--body);color:var(--muted);text-transform:none;margin-left:8px}
+.album:not(.open) .gallery li:nth-child(n+9){display:none}
+.album-more{text-align:center;margin:26px 0 0}
+.about-sec{border-top:1px solid var(--line);border-bottom:0}

@@ -48,17 +48,21 @@ if(bar&&document.body.classList.contains('is-post')){
   addEventListener('scroll',upd,{passive:true});upd();
 }
 
-// gallery lightbox
-var gb=$$('.gallery button');
-if(gb.length){
+// gallery: album tabs, show-all, lightbox
+$$('.album-tabs button').forEach(function(t){t.addEventListener('click',function(){
+  $$('.album-tabs button').forEach(function(x){x.classList.toggle('on',x===t);x.setAttribute('aria-selected',x===t)});
+  $$('.album').forEach(function(al){al.hidden=al.id!=='album-'+t.dataset.album});
+})});
+$$('.show-all').forEach(function(b){b.addEventListener('click',function(){var al=b.closest('.album');var o=al.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Show fewer photos':'Show all '+al.querySelectorAll('.gallery li').length+' photos'})});
+if($('.gallery button')){
   var lb=document.createElement('div');lb.className='lightbox';lb.hidden=true;lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');lb.setAttribute('aria-label','Photo viewer');
   lb.innerHTML='<button class="lb-btn lb-close" aria-label="Close">&#10005;</button><button class="lb-btn lb-prev" aria-label="Previous photo">&#8592;</button><img alt=""><p></p><p class="count"></p><button class="lb-btn lb-next" aria-label="Next photo">&#8594;</button>';
   document.body.appendChild(lb);
-  var im=$('img',lb),ps=$$('p',lb),cur=0,opener=null;
+  var im=$('img',lb),ps=$$('p',lb),cur=0,opener=null,gb=[];
   var go=function(n){cur=(n+gb.length)%gb.length;var b=gb[cur];im.src=b.dataset.full;im.alt=b.dataset.cap;ps[0].textContent=b.dataset.cap;ps[1].textContent=(cur+1)+' / '+gb.length};
-  var open=function(n){opener=document.activeElement;go(n);lb.hidden=false;document.body.style.overflow='hidden';$('.lb-close',lb).focus()};
+  var open=function(list,n){gb=list;opener=document.activeElement;go(n);lb.hidden=false;document.body.style.overflow='hidden';$('.lb-close',lb).focus()};
   var close=function(){lb.hidden=true;document.body.style.overflow='';opener&&opener.focus()};
-  gb.forEach(function(b,k){b.addEventListener('click',function(){open(k)})});
+  $$('.album').forEach(function(al){var list=$$('.gallery button',al);list.forEach(function(b,k){b.addEventListener('click',function(){open(list,k)})})});
   $('.lb-close',lb).addEventListener('click',close);$('.lb-prev',lb).addEventListener('click',function(){go(cur-1)});$('.lb-next',lb).addEventListener('click',function(){go(cur+1)});
   lb.addEventListener('click',function(e){if(e.target===lb)close()});
   document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')go(cur-1);if(e.key==='ArrowRight')go(cur+1)});
