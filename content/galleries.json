@@ -5563,6 +5563,338 @@
   ]
  },
  {
+  "id": "st-thomas-at-bethel",
+  "title": "St. Thomas at Bethel",
+  "date": "2018-11-10",
+  "cover": "/assets/gallery/covers/st-thomas-at-bethel.jpg",
+  "photos": [
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/001.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/001.jpg",
+    "w": 520,
+    "h": 433
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/002.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/002.jpg",
+    "w": 520,
+    "h": 516
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/003.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/003.jpg",
+    "w": 520,
+    "h": 474
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/004.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/004.jpg",
+    "w": 520,
+    "h": 462
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/005.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/005.jpg",
+    "w": 520,
+    "h": 376
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/006.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/006.jpg",
+    "w": 520,
+    "h": 389
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/007.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/007.jpg",
+    "w": 511,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/008.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/008.jpg",
+    "w": 520,
+    "h": 402
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/009.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/009.jpg",
+    "w": 501,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/010.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/010.jpg",
+    "w": 520,
+    "h": 392
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/011.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/011.jpg",
+    "w": 520,
+    "h": 428
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/012.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/012.jpg",
+    "w": 520,
+    "h": 342
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/013.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/013.jpg",
+    "w": 410,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/014.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/014.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/015.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/015.jpg",
+    "w": 520,
+    "h": 335
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/016.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/016.jpg",
+    "w": 520,
+    "h": 345
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/017.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/017.jpg",
+    "w": 520,
+    "h": 327
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/018.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/018.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/019.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/019.jpg",
+    "w": 520,
+    "h": 439
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/020.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/020.jpg",
+    "w": 520,
+    "h": 395
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/021.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/021.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/022.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/022.jpg",
+    "w": 491,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/023.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/023.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/024.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/024.jpg",
+    "w": 433,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/025.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/025.jpg",
+    "w": 520,
+    "h": 509
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/026.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/026.jpg",
+    "w": 482,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/027.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/027.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/028.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/028.jpg",
+    "w": 520,
+    "h": 445
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/029.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/029.jpg",
+    "w": 458,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/030.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/030.jpg",
+    "w": 520,
+    "h": 264
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/031.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/031.jpg",
+    "w": 520,
+    "h": 482
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/032.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/032.jpg",
+    "w": 520,
+    "h": 331
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/033.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/033.jpg",
+    "w": 500,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/034.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/034.jpg",
+    "w": 520,
+    "h": 488
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/035.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/035.jpg",
+    "w": 520,
+    "h": 486
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/036.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/036.jpg",
+    "w": 448,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/037.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/037.jpg",
+    "w": 520,
+    "h": 342
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/038.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/038.jpg",
+    "w": 520,
+    "h": 266
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/039.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/039.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/040.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/040.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/041.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/041.jpg",
+    "w": 407,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/042.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/042.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/043.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/043.jpg",
+    "w": 505,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/044.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/044.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/045.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/045.jpg",
+    "w": 520,
+    "h": 401
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/046.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/046.jpg",
+    "w": 520,
+    "h": 459
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/047.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/047.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/048.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/048.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/049.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/049.jpg",
+    "w": 469,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/050.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/050.jpg",
+    "w": 520,
+    "h": 408
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/051.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/051.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/052.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/052.jpg",
+    "w": 520,
+    "h": 351
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/053.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/053.jpg",
+    "w": 291,
+    "h": 520
+   },
+   {
+    "full": "/assets/gallery/st-thomas-at-bethel/054.jpg",
+    "thumb": "/assets/gallery/st-thomas-at-bethel/thumb/054.jpg",
+    "w": 520,
+    "h": 390
+   }
+  ]
+ },
+ {
   "id": "game-day",
   "title": "Game Day Photos",
   "photos": [
