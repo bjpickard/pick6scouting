@@ -62,7 +62,7 @@ if($('.gallery button')){
   var go=function(n){cur=(n+gb.length)%gb.length;var b=gb[cur];im.src=b.dataset.full;im.alt=b.dataset.cap;ps[0].textContent=b.dataset.cap;ps[1].textContent=(cur+1)+' / '+gb.length};
   var open=function(list,n){gb=list;opener=document.activeElement;go(n);lb.hidden=false;document.body.style.overflow='hidden';$('.lb-close',lb).focus()};
   var close=function(){lb.hidden=true;document.body.style.overflow='';opener&&opener.focus()};
-  $$('.album').forEach(function(al){var list=$$('.gallery button',al);list.forEach(function(b,k){b.addEventListener('click',function(){open(list,k)})})});
+  $$('.gallery').forEach(function(al){var list=$$('button',al);list.forEach(function(b,k){b.addEventListener('click',function(){open(list,k)})})});
   $('.lb-close',lb).addEventListener('click',close);$('.lb-prev',lb).addEventListener('click',function(){go(cur-1)});$('.lb-next',lb).addEventListener('click',function(){go(cur+1)});
   lb.addEventListener('click',function(e){if(e.target===lb)close()});
   document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')go(cur-1);if(e.key==='ArrowRight')go(cur+1)});

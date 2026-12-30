@@ -235,15 +235,10 @@ ${books.slice(1).map(([t, img, href, cta]) => `    <li><a href="${href}" target=
 
 
 <section class="wrap block" id="galleries">
-  <div class="sec-head"><h2 class="sec">Gallery</h2><span class="hint">Tap a photo to open the viewer</span></div>
-  ${albums.length > 1 ? `<div class="album-tabs" role="tablist" aria-label="Photo galleries">${albums.map((al, k) => `<button type="button" role="tab" data-album="${al.id}" aria-selected="${k === 0}"${k === 0 ? ' class="on"' : ''}>${esc(al.title)} <em>${al.photos.length}</em></button>`).join('')}</div>` : ''}
-${albums.map((al, k) => `  <div class="album" id="album-${al.id}"${k ? ' hidden' : ''}>
-    ${albums.length === 1 ? `<h3 class="album-title">${esc(al.title)} <em>${al.photos.length} photos</em></h3>` : ''}
-    <ul class="gallery">
-${al.photos.map(ph => `      <li><button type="button" data-full="${ph.full}" data-cap="${escA(ph.caption)}"><img src="${ph.thumb}" alt="${escA(ph.caption)}" loading="lazy" decoding="async"><span>${esc(ph.caption)}</span></button></li>`).join('\n')}
-    </ul>
-    ${al.photos.length > 8 ? `<p class="album-more"><button type="button" class="btn ghost show-all" aria-expanded="false">Show all ${al.photos.length} photos</button></p>` : ''}
-  </div>`).join('\n')}
+  <div class="sec-head"><h2 class="sec">Galleries</h2><span class="hint">Choose an album to see every photo</span></div>
+  <div class="album-cards">
+${albums.map(al => `    <a class="album-card" href="/gallery/${al.id}/"><span class="ac-img"><img src="${al.photos[0].thumb}" alt="" loading="lazy" decoding="async" width="${al.photos[0].w}" height="${al.photos[0].h}"></span><span class="ac-t">${esc(al.title)}</span><span class="ac-n">${al.photos.length} photos &rarr;</span></a>`).join('\n')}
+  </div>
 </section>
 
 <section class="about-sec" id="about"><div class="wrap block">
@@ -262,8 +257,23 @@ write('index.html', layout({
   canonical: '/', active: 'Home', body: home, ogImage: '/assets/books/the-pick-is-in.jpg', bodyClass: 'is-home'
 }));
 
+// ---- gallery album pages ----
+for (const al of albums) {
+  const body = `<section class="page-head album-head"><div class="wrap">
+  <p class="crumb"><a href="/#galleries">&larr; All galleries</a></p>
+  <h1>${esc(al.title)}</h1>
+  <p class="byline">${al.photos.length} photos &middot; click any photo to open the viewer</p>
+</div></section>
+<section class="wrap album-page">
+  <ul class="gallery">
+${al.photos.map((ph, i) => { const cap = ph.caption || ''; const alt = cap || `${al.title}, photo ${i + 1}`; return `    <li><button type="button" data-full="${ph.full}" data-cap="${escA(cap)}"><img src="${ph.thumb}" alt="${escA(alt)}" loading="lazy" decoding="async" width="${ph.w}" height="${ph.h}">${cap ? `<span>${esc(cap)}</span>` : ''}</button></li>`; }).join('\n')}
+  </ul>
+</section>`;
+  write(`gallery/${al.id}/index.html`, layout({ title: `${al.title} | Pick-6 Scouting`, desc: `${al.title}: photo gallery from Pick-6 Scouting.`, canonical: `/gallery/${al.id}/`, active: 'Gallery', body, ogImage: al.photos[0].full, bodyClass: 'is-album' }));
+}
+
 // ---- sitemap / robots / 404 ----
-const urls = ['/'];
+const urls = ['/', ...albums.map(al => `/gallery/${al.id}/`)];
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${SITE}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 write('404.html', layout({ title: 'Page not found | Pick-6 Scouting', desc: 'Page not found.', canonical: '/404.html', active: '', body: '<section class="wrap narrow notfound"><h1>Incomplete pass</h1><p>That page is out of bounds. Head back to the <a href="/">home page</a> .</p></section>' }));

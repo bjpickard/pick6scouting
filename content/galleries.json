@@ -1,108 +1,2128 @@
 [
-  {
-    "id": "game-day",
-    "title": "Game Day Photos",
-    "photos": [
-      {
-        "full": "/assets/gallery/01.jpg",
-        "thumb": "/assets/gallery/thumb/01.jpg",
-        "caption": "Saint John's at UW-River Falls"
-      },
-      {
-        "full": "/assets/gallery/02.jpg",
-        "thumb": "/assets/gallery/thumb/02.jpg",
-        "caption": "2025 East-West Shrine Bowl"
-      },
-      {
-        "full": "/assets/gallery/03.jpg",
-        "thumb": "/assets/gallery/thumb/03.jpg",
-        "caption": "Saint John's at Bethel"
-      },
-      {
-        "full": "/assets/gallery/04.jpg",
-        "thumb": "/assets/gallery/thumb/04.jpg",
-        "caption": "Hamline at Macalester"
-      },
-      {
-        "full": "/assets/gallery/05.jpg",
-        "thumb": "/assets/gallery/thumb/05.jpg",
-        "caption": "Wartburg at Gustavus"
-      },
-      {
-        "full": "/assets/gallery/06.jpg",
-        "thumb": "/assets/gallery/thumb/06.jpg",
-        "caption": "Bethel at Saint John's"
-      },
-      {
-        "full": "/assets/gallery/07.jpg",
-        "thumb": "/assets/gallery/thumb/07.jpg",
-        "caption": "Saint John's vs. St. Thomas"
-      },
-      {
-        "full": "/assets/gallery/08.jpg",
-        "thumb": "/assets/gallery/thumb/08.jpg",
-        "caption": "Carleton at Hamline"
-      },
-      {
-        "full": "/assets/gallery/09.jpg",
-        "thumb": "/assets/gallery/thumb/09.jpg",
-        "caption": "Bethel at UW-River Falls"
-      },
-      {
-        "full": "/assets/gallery/10.jpg",
-        "thumb": "/assets/gallery/thumb/10.jpg",
-        "caption": "Saint John's at UW-Stout"
-      },
-      {
-        "full": "/assets/gallery/11.jpg",
-        "thumb": "/assets/gallery/thumb/11.jpg",
-        "caption": "Wartburg at Bethel"
-      },
-      {
-        "full": "/assets/gallery/12.jpg",
-        "thumb": "/assets/gallery/thumb/12.jpg",
-        "caption": "St. Thomas at Bethel"
-      },
-      {
-        "full": "/assets/gallery/13.jpg",
-        "thumb": "/assets/gallery/thumb/13.jpg",
-        "caption": "St. Thomas at Saint John's"
-      },
-      {
-        "full": "/assets/gallery/14.jpg",
-        "thumb": "/assets/gallery/thumb/14.jpg",
-        "caption": "Gustavus at Bethel"
-      },
-      {
-        "full": "/assets/gallery/15.jpg",
-        "thumb": "/assets/gallery/thumb/15.jpg",
-        "caption": "Hamline at St. Thomas"
-      },
-      {
-        "full": "/assets/gallery/16.jpg",
-        "thumb": "/assets/gallery/thumb/16.jpg",
-        "caption": "Concordia at Augsburg"
-      },
-      {
-        "full": "/assets/gallery/17.jpg",
-        "thumb": "/assets/gallery/thumb/17.jpg",
-        "caption": "Berry at St. Thomas"
-      },
-      {
-        "full": "/assets/gallery/18.jpg",
-        "thumb": "/assets/gallery/thumb/18.jpg",
-        "caption": "Eureka at St. Thomas"
-      },
-      {
-        "full": "/assets/gallery/19.jpg",
-        "thumb": "/assets/gallery/thumb/19.jpg",
-        "caption": "Saint John's vs. St. Thomas"
-      },
-      {
-        "full": "/assets/gallery/20.jpg",
-        "thumb": "/assets/gallery/thumb/20.jpg",
-        "caption": "UW-Eau Claire at St. Thomas"
-      }
-    ]
-  }
+ {
+  "id": "game-day",
+  "title": "Game Day Photos",
+  "photos": [
+   {
+    "full": "/assets/gallery/01.jpg",
+    "thumb": "/assets/gallery/thumb/01.jpg",
+    "caption": "Saint John's at UW-River Falls",
+    "w": 560,
+    "h": 412
+   },
+   {
+    "full": "/assets/gallery/02.jpg",
+    "thumb": "/assets/gallery/thumb/02.jpg",
+    "caption": "2025 East-West Shrine Bowl",
+    "w": 560,
+    "h": 372
+   },
+   {
+    "full": "/assets/gallery/03.jpg",
+    "thumb": "/assets/gallery/thumb/03.jpg",
+    "caption": "Saint John's at Bethel",
+    "w": 560,
+    "h": 372
+   },
+   {
+    "full": "/assets/gallery/04.jpg",
+    "thumb": "/assets/gallery/thumb/04.jpg",
+    "caption": "Hamline at Macalester",
+    "w": 560,
+    "h": 372
+   },
+   {
+    "full": "/assets/gallery/05.jpg",
+    "thumb": "/assets/gallery/thumb/05.jpg",
+    "caption": "Wartburg at Gustavus",
+    "w": 560,
+    "h": 372
+   },
+   {
+    "full": "/assets/gallery/06.jpg",
+    "thumb": "/assets/gallery/thumb/06.jpg",
+    "caption": "Bethel at Saint John's",
+    "w": 560,
+    "h": 372
+   },
+   {
+    "full": "/assets/gallery/07.jpg",
+    "thumb": "/assets/gallery/thumb/07.jpg",
+    "caption": "Saint John's vs. St. Thomas",
+    "w": 560,
+    "h": 410
+   },
+   {
+    "full": "/assets/gallery/08.jpg",
+    "thumb": "/assets/gallery/thumb/08.jpg",
+    "caption": "Carleton at Hamline",
+    "w": 560,
+    "h": 372
+   },
+   {
+    "full": "/assets/gallery/09.jpg",
+    "thumb": "/assets/gallery/thumb/09.jpg",
+    "caption": "Bethel at UW-River Falls",
+    "w": 560,
+    "h": 400
+   },
+   {
+    "full": "/assets/gallery/10.jpg",
+    "thumb": "/assets/gallery/thumb/10.jpg",
+    "caption": "Saint John's at UW-Stout",
+    "w": 560,
+    "h": 372
+   },
+   {
+    "full": "/assets/gallery/11.jpg",
+    "thumb": "/assets/gallery/thumb/11.jpg",
+    "caption": "Wartburg at Bethel",
+    "w": 560,
+    "h": 378
+   },
+   {
+    "full": "/assets/gallery/12.jpg",
+    "thumb": "/assets/gallery/thumb/12.jpg",
+    "caption": "St. Thomas at Bethel",
+    "w": 560,
+    "h": 372
+   },
+   {
+    "full": "/assets/gallery/13.jpg",
+    "thumb": "/assets/gallery/thumb/13.jpg",
+    "caption": "St. Thomas at Saint John's",
+    "w": 560,
+    "h": 372
+   },
+   {
+    "full": "/assets/gallery/14.jpg",
+    "thumb": "/assets/gallery/thumb/14.jpg",
+    "caption": "Gustavus at Bethel",
+    "w": 560,
+    "h": 372
+   },
+   {
+    "full": "/assets/gallery/15.jpg",
+    "thumb": "/assets/gallery/thumb/15.jpg",
+    "caption": "Hamline at St. Thomas",
+    "w": 560,
+    "h": 372
+   },
+   {
+    "full": "/assets/gallery/16.jpg",
+    "thumb": "/assets/gallery/thumb/16.jpg",
+    "caption": "Concordia at Augsburg",
+    "w": 560,
+    "h": 372
+   },
+   {
+    "full": "/assets/gallery/17.jpg",
+    "thumb": "/assets/gallery/thumb/17.jpg",
+    "caption": "Berry at St. Thomas",
+    "w": 560,
+    "h": 445
+   },
+   {
+    "full": "/assets/gallery/18.jpg",
+    "thumb": "/assets/gallery/thumb/18.jpg",
+    "caption": "Eureka at St. Thomas",
+    "w": 560,
+    "h": 428
+   },
+   {
+    "full": "/assets/gallery/19.jpg",
+    "thumb": "/assets/gallery/thumb/19.jpg",
+    "caption": "Saint John's vs. St. Thomas",
+    "w": 560,
+    "h": 375
+   },
+   {
+    "full": "/assets/gallery/20.jpg",
+    "thumb": "/assets/gallery/thumb/20.jpg",
+    "caption": "UW-Eau Claire at St. Thomas",
+    "w": 560,
+    "h": 375
+   }
+  ]
+ },
+ {
+  "id": "shrine-2025",
+  "title": "2025 East-West Shrine Bowl",
+  "photos": [
+   {
+    "full": "/assets/gallery/shrine-2025/001.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/001.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/002.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/002.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/003.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/003.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/004.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/004.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/005.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/005.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/006.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/006.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/007.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/007.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/008.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/008.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/009.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/009.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/010.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/010.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/011.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/011.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/012.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/012.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/013.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/013.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/014.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/014.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/015.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/015.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/016.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/016.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/017.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/017.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/018.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/018.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/019.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/019.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/020.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/020.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/021.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/021.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/022.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/022.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/023.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/023.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/024.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/024.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/025.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/025.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/026.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/026.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/027.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/027.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/028.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/028.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/029.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/029.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/030.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/030.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/031.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/031.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/032.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/032.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/033.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/033.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/034.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/034.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/035.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/035.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/036.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/036.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/037.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/037.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/038.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/038.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/039.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/039.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/040.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/040.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/041.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/041.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/042.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/042.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/043.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/043.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/044.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/044.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/045.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/045.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/046.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/046.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/047.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/047.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/048.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/048.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/049.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/049.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/050.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/050.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/051.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/051.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/052.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/052.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/053.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/053.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/054.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/054.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/055.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/055.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/056.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/056.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/057.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/057.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/058.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/058.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/059.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/059.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/060.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/060.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/061.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/061.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/062.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/062.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/063.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/063.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/064.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/064.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/065.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/065.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/066.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/066.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/067.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/067.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/068.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/068.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/069.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/069.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/070.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/070.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/071.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/071.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/072.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/072.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/073.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/073.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/074.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/074.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/075.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/075.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/076.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/076.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/077.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/077.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/078.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/078.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/079.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/079.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/080.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/080.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/081.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/081.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/082.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/082.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/083.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/083.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/084.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/084.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/085.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/085.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/086.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/086.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/087.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/087.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/088.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/088.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/089.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/089.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/090.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/090.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/091.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/091.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/092.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/092.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/093.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/093.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/094.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/094.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/095.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/095.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/096.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/096.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/097.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/097.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/098.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/098.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/099.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/099.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/100.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/100.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/101.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/101.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/102.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/102.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/103.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/103.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/104.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/104.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/105.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/105.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/106.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/106.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/107.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/107.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/108.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/108.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/109.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/109.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/110.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/110.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/111.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/111.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/112.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/112.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/113.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/113.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/114.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/114.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/115.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/115.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/116.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/116.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/117.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/117.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/118.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/118.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/119.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/119.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/120.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/120.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/121.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/121.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/122.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/122.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/123.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/123.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/124.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/124.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/125.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/125.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/126.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/126.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/127.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/127.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/128.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/128.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/129.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/129.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/130.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/130.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/131.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/131.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/132.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/132.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/133.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/133.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/134.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/134.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/135.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/135.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/136.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/136.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/137.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/137.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/138.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/138.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/139.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/139.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/140.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/140.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/141.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/141.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/142.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/142.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/143.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/143.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/144.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/144.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/145.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/145.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/146.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/146.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/147.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/147.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/148.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/148.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/149.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/149.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/150.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/150.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/151.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/151.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/152.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/152.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/153.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/153.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/154.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/154.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/155.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/155.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/156.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/156.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/157.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/157.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/158.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/158.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/159.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/159.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/160.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/160.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/161.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/161.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/162.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/162.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/163.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/163.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/164.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/164.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/165.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/165.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/166.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/166.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/167.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/167.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/168.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/168.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/169.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/169.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/170.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/170.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/171.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/171.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/172.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/172.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/173.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/173.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/174.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/174.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/175.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/175.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/176.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/176.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/177.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/177.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/178.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/178.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/179.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/179.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/180.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/180.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/181.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/181.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/182.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/182.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/183.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/183.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/184.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/184.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/185.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/185.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/186.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/186.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/187.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/187.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/188.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/188.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/189.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/189.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/190.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/190.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/191.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/191.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/192.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/192.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/193.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/193.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/194.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/194.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/195.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/195.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/196.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/196.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/197.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/197.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/198.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/198.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/199.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/199.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/200.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/200.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/201.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/201.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/202.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/202.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/203.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/203.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/204.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/204.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/205.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/205.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/206.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/206.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/207.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/207.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/208.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/208.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/209.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/209.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/210.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/210.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/211.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/211.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/212.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/212.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/213.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/213.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/214.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/214.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/215.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/215.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/216.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/216.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/217.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/217.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/218.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/218.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/219.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/219.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/220.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/220.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/221.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/221.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/222.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/222.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/223.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/223.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/224.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/224.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/225.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/225.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/226.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/226.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/227.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/227.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/228.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/228.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/229.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/229.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/230.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/230.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/231.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/231.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/232.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/232.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/233.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/233.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/234.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/234.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/235.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/235.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/236.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/236.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/237.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/237.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/238.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/238.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/239.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/239.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/240.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/240.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/241.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/241.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/242.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/242.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/243.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/243.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/244.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/244.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/245.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/245.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/246.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/246.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/247.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/247.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/248.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/248.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/249.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/249.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/250.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/250.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/251.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/251.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/252.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/252.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/253.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/253.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/254.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/254.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/255.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/255.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/256.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/256.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/257.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/257.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/258.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/258.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/259.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/259.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/260.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/260.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/261.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/261.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/262.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/262.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/263.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/263.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/264.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/264.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/265.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/265.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/266.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/266.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/267.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/267.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/268.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/268.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/269.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/269.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/270.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/270.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/271.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/271.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/272.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/272.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/273.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/273.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/274.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/274.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/275.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/275.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/276.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/276.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/277.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/277.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/278.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/278.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/279.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/279.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/280.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/280.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/281.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/281.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/282.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/282.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/283.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/283.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/284.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/284.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/285.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/285.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/286.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/286.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/287.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/287.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/288.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/288.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/289.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/289.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/290.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/290.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/291.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/291.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/292.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/292.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/293.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/293.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/294.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/294.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/295.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/295.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/296.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/296.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/297.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/297.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/298.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/298.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/299.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/299.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/300.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/300.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/301.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/301.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/302.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/302.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/303.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/303.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/304.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/304.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/305.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/305.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/306.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/306.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/307.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/307.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/308.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/308.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/309.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/309.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/310.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/310.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/311.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/311.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/312.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/312.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/313.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/313.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/314.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/314.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/315.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/315.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/316.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/316.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/317.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/317.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/318.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/318.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/319.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/319.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/320.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/320.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/321.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/321.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/322.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/322.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/323.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/323.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/324.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/324.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/325.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/325.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/326.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/326.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/327.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/327.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/328.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/328.jpg",
+    "w": 520,
+    "h": 346
+   },
+   {
+    "full": "/assets/gallery/shrine-2025/329.jpg",
+    "thumb": "/assets/gallery/shrine-2025/thumb/329.jpg",
+    "w": 520,
+    "h": 346
+   }
+  ]
+ }
 ]
