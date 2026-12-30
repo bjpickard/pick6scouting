@@ -6,7 +6,7 @@ Dec. 6, 2025 - Ramer Field - River Falls, WI
 
 UW-River Falls 42, Saint John's 14 | [Box Score](https://uwrfsports.com/sports/football/stats/2025/saint-john-s/boxscore/7928) | [UW-River Falls Recap](https://uwrfsports.com/news/2025/12/6/football-falcons-advance-to-ncaa-quarterfinals-with-41-14-victory-over-saint-john-s.aspx) | [Saint John's Recap](https://gojohnnies.com/news/2025/12/6/football-despite-quick-start-johnnies-fall-42-14-to-uw-river-falls-in-ncaa-playoffs.aspx) |
 
-![Saint John's WR [Dylan Wheeler](https://gojohnnies.com/sports/football/roster/dylan-wheeler/16923)](/assets/posts/dylan-wheeler.jpg)
+![Saint John's WR Dylan Wheeler](/assets/posts/dylan-wheeler.jpg)
 
 ## Game Notes
 
