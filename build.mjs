@@ -241,7 +241,7 @@ const home = `<section class="hero" data-carousel aria-roledescription="carousel
 <section class="wrap block" id="latest">
   <div class="sec-head"><h2 class="sec">Latest from the Notebook</h2><a class="more-link" href="/blog/">All ${posts.length} posts &rarr;</a></div>
   <div class="cards feature">
-${latest.map((p, i) => card(p, i === 0 ? 'lead' : '')).join('\n')}
+${posts.slice(0, 7).map((p, i) => card(p, i === 0 ? 'lead' : '')).join('\n')}
   </div>
 </section>
 
