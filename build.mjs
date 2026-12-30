@@ -70,7 +70,7 @@ ${body}
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <img src="/assets/img/logo-gold.png" alt="Pick-6 Scouting" width="130" height="41" loading="lazy">
+    <img src="/assets/img/logo-footer.png" alt="Pick-6 Scouting" width="130" height="41" loading="lazy">
     <nav aria-label="Footer">${foot}</nav>
     <p>&copy; ${year} Pick-6 Scouting | Pick-6 Communications, LLC</p>
   </div>

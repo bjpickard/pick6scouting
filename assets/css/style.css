@@ -272,7 +272,7 @@ a{color:#185834}a:hover{color:#0f3d27}
 .gallery span{color:#fff}
 .lightbox{background:rgba(8,20,14,.96)}
 .site-footer{background:var(--green-dk);border-top:0}
-.site-footer img{filter:none;background:#faf6ec;border-radius:10px;padding:6px 12px;height:50px}
+.site-footer img{height:50px;width:auto}
 .site-footer nav a{color:#e9dfbf}.site-footer nav a:hover{color:var(--gold)}
 .site-footer p{color:#b9c7bd}
 .post-head{background:#fff}.post-body{color:#26302a}.post-body h2,.post-body h3{color:var(--green-dk)}
