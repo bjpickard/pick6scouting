@@ -189,7 +189,7 @@ const books = [
   ['Allen: The Cowboy Rides Away', 'allen-the-cowboy-rides-away.jpg', '/assets/pdfs/allen-the-cowboy-rides-away.pdf', 'Read the PDF'],
   ['Wrestling Rewritten: Reimagining Professional Wrestling’s Greatest Missteps and What-Ifs', 'wrestling-rewritten.jpg', 'https://www.amazon.com/Wrestling-Rewritten-Reimagining-Professional-Wrestlings/dp/B09FS5FVFV', 'Buy on Amazon'],
 ];
-const albums = JSON.parse(fs.readFileSync(path.join(root, 'content/galleries.json'), 'utf8'));
+const albums = JSON.parse(fs.readFileSync(path.join(root, 'content/galleries.json'), 'utf8')).filter(a => !a.hidden); // hidden albums stay in the JSON but are not published
 
 const bookDesc = { 0: 'Ki-Jana to Caleb and the making of the modern NFL Draft.' };
 const slides = books.map(([t, img, href, cta], i) => `<article class="slide${i === 0 ? ' on' : ''}" data-slide aria-roledescription="slide" aria-label="${i + 1} of ${books.length}">
